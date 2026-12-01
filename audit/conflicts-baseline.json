@@ -1,0 +1,4628 @@
+{
+  "hard": 4,
+  "items": {
+    "hard:upaparvan-label-leak": [
+      {
+        "books": [
+          14,
+          15
+        ],
+        "upaparvan": "Anugita"
+      },
+      {
+        "books": [
+          9,
+          10
+        ],
+        "upaparvan": "Gadayuddha"
+      },
+      {
+        "books": [
+          15,
+          16,
+          17,
+          18
+        ],
+        "upaparvan": "Naradagamana"
+      },
+      {
+        "books": [
+          7,
+          8,
+          9
+        ],
+        "upaparvan": "Narayana Astra Moksha"
+      }
+    ],
+    "info:event-reanchored": [
+      {
+        "anchored": "mbh:13.154.2",
+        "first_mention": "mbh:5.186.20",
+        "node": "mbh:event/death-of-bhishma"
+      },
+      {
+        "anchored": "mbh:8.67.21",
+        "first_mention": "mbh:8.29.7",
+        "node": "mbh:event/death-of-karna"
+      },
+      {
+        "anchored": "vr:2.12.89",
+        "first_mention": "vr:1.1.32",
+        "node": "ram:event/death-of-dasharatha"
+      },
+      {
+        "anchored": "vr:4.18.18",
+        "first_mention": "vr:1.1.68",
+        "node": "ram:event/death-of-valin"
+      },
+      {
+        "anchored": "vr:3.18.20",
+        "first_mention": "vr:1.1.46",
+        "node": "ram:event/disfigurement-of-shurpanakha"
+      },
+      {
+        "anchored": "vr:2.9.19",
+        "first_mention": "vr:1.1.20",
+        "node": "ram:event/rama-coronation"
+      },
+      {
+        "anchored": "vr:2.9.20",
+        "first_mention": "vr:1.1.22",
+        "node": "ram:event/rama-exile"
+      },
+      {
+        "anchored": "vr:4.5.1",
+        "first_mention": "vr:1.1.61",
+        "node": "ram:event/rama-sugriva-alliance"
+      },
+      {
+        "anchored": "vr:3.49.17",
+        "first_mention": "vr:1.1.49",
+        "node": "ram:event/sita-abduction"
+      },
+      {
+        "anchored": "vr:1.67.22",
+        "first_mention": "vr:1.3.11",
+        "node": "ram:event/sita-marriage"
+      },
+      {
+        "anchored": "vr:4.18.59",
+        "first_mention": "vr:1.3.23",
+        "node": "ram:event/vali-sugriva-duel"
+      },
+      {
+        "anchored": "vr:6.18.37",
+        "first_mention": "vr:1.3.35",
+        "node": "ram:event/vibhishana-joins-rama"
+      }
+    ],
+    "soft:anusvara-label": [
+      {
+        "as_written": "Ahaṅkāra",
+        "label": "Ahaṃkāra",
+        "node": "ashta:concept/ahamkara"
+      },
+      {
+        "as_written": "sāṅkhya",
+        "label": "sāṃkhya",
+        "node": "gita:concept/sankhya"
+      },
+      {
+        "as_written": "Nandana",
+        "label": "Naṃdana",
+        "node": "devi:place/nandana"
+      },
+      {
+        "as_written": "Vindhya",
+        "label": "Viṃdhya",
+        "node": "devi:place/vindhya"
+      },
+      {
+        "as_written": "Cāndrāyaṇa",
+        "label": "Cāṃdrāyaṇa",
+        "node": "mbh:concept/chamdrayana"
+      },
+      {
+        "as_written": "Pañcarātra",
+        "label": "Paṃcarātra",
+        "node": "mbh:concept/pamcharatra"
+      },
+      {
+        "as_written": "Puṇḍarīka",
+        "label": "Puṃḍarīka",
+        "node": "mbh:concept/pumdarika"
+      },
+      {
+        "as_written": "Sāṅkhyayoga",
+        "label": "Sāṃkhyayoga",
+        "node": "mbh:concept/samkhyayoga"
+      },
+      {
+        "as_written": "Uñcha",
+        "label": "Uṃcha",
+        "node": "mbh:concept/umcha"
+      },
+      {
+        "as_written": "Campakas",
+        "label": "Caṃpakas",
+        "node": "mbh:group/champakas"
+      },
+      {
+        "as_written": "Gāndhāras",
+        "label": "Gāṃdhāras",
+        "node": "mbh:group/gamdharas"
+      },
+      {
+        "as_written": "Kuraṅgas",
+        "label": "Kuraṃgas",
+        "node": "mbh:group/kuramgas"
+      },
+      {
+        "as_written": "Muñjavāns",
+        "label": "Muṃjavāns",
+        "node": "mbh:group/mumjavans"
+      },
+      {
+        "as_written": "Piṇḍas",
+        "label": "Piṃḍas",
+        "node": "mbh:group/pimdas"
+      },
+      {
+        "as_written": "Śārṅgakas",
+        "label": "Śārṃgakas",
+        "node": "mbh:group/sharmgakas"
+      },
+      {
+        "as_written": "Sṛñjayas",
+        "label": "Sṛṃjayas",
+        "node": "mbh:group/srimjayas"
+      },
+      {
+        "as_written": "Taṅgaṇas",
+        "label": "Taṃgaṇas",
+        "node": "mbh:group/tamganas"
+      },
+      {
+        "as_written": "Vaṅgas",
+        "label": "Vaṃgas",
+        "node": "mbh:group/vamgas"
+      },
+      {
+        "as_written": "Vedāntas",
+        "label": "Vedāṃtas",
+        "node": "mbh:group/vedamtas"
+      },
+      {
+        "as_written": "Aindra",
+        "label": "Aiṃdra",
+        "node": "mbh:object/aimdra"
+      },
+      {
+        "as_written": "Añjalika",
+        "label": "Aṃjalika",
+        "node": "mbh:object/amjalika"
+      },
+      {
+        "as_written": "Anantavijaya",
+        "label": "Anaṃtavijaya",
+        "node": "mbh:object/anamtavijaya-anantavijaya"
+      },
+      {
+        "as_written": "Muñja",
+        "label": "Muṃja",
+        "node": "mbh:object/mumja"
+      },
+      {
+        "as_written": "Paṇḍitaka",
+        "label": "Paṃḍitaka",
+        "node": "mbh:object/pamditaka"
+      },
+      {
+        "as_written": "Sāraṅga",
+        "label": "Sāraṃga",
+        "node": "mbh:object/saramga"
+      },
+      {
+        "as_written": "Śārṅga",
+        "label": "Śārṃga",
+        "node": "mbh:object/sharmga"
+      },
+      {
+        "as_written": "Sūryakānta",
+        "label": "Sūryakāṃta",
+        "node": "mbh:object/suryakamta"
+      },
+      {
+        "as_written": "Adṛśyantī",
+        "label": "Adṛśyaṃtī",
+        "node": "mbh:person/adrishyamti"
+      },
+      {
+        "as_written": "Alambusa",
+        "label": "Alaṃbusa",
+        "node": "mbh:person/alambusa"
+      },
+      {
+        "as_written": "Ambaṣṭha",
+        "label": "Aṃbaṣṭha",
+        "node": "mbh:person/ambashtha"
+      },
+      {
+        "as_written": "Aṅgada",
+        "label": "Aṃgada",
+        "node": "mbh:person/amgada-angada"
+      },
+      {
+        "as_written": "Aṅgāraparṇa",
+        "label": "Aṃgāraparṇa",
+        "node": "mbh:person/amgaraparna"
+      },
+      {
+        "as_written": "Aṅgāriṣṭha",
+        "label": "Aṃgāriṣṭha",
+        "node": "mbh:person/amgarishtha"
+      },
+      {
+        "as_written": "Aṅgirā",
+        "label": "Aṃgirā",
+        "node": "mbh:person/amgira"
+      },
+      {
+        "as_written": "Anaṅga",
+        "label": "Anaṃga",
+        "node": "mbh:person/anamga"
+      },
+      {
+        "as_written": "Aṇīmāṇḍavya",
+        "label": "Aṇīmāṃḍavya",
+        "node": "mbh:person/animamdavya-animandavya"
+      },
+      {
+        "as_written": "Anuvinda",
+        "label": "Anuviṃda",
+        "node": "mbh:person/anuvimda-anuvinda"
+      },
+      {
+        "as_written": "Apāntaratamāś",
+        "label": "Apāṃtaratamāś",
+        "node": "mbh:person/apamtaratamash"
+      },
+      {
+        "as_written": "Arundhatī",
+        "label": "Aruṃdhatī",
+        "node": "mbh:person/arumdhati"
+      },
+      {
+        "as_written": "Asamañjā",
+        "label": "Asamaṃjā",
+        "node": "mbh:person/asamamja"
+      },
+      {
+        "as_written": "Avantī",
+        "label": "Avaṃtī",
+        "node": "mbh:person/avamti"
+      },
+      {
+        "as_written": "Avindhya",
+        "label": "Aviṃdhya",
+        "node": "mbh:person/avimdhya-avindhya"
+      },
+      {
+        "as_written": "Bandin",
+        "label": "Baṃdin",
+        "node": "mbh:person/bamdin"
+      },
+      {
+        "as_written": "Bhaṅgāśvana",
+        "label": "Bhaṃgāśvana",
+        "node": "mbh:person/bhamgashvana"
+      },
+      {
+        "as_written": "Caṇḍakauśika",
+        "label": "Caṃḍakauśika",
+        "node": "mbh:person/chamdakaushika"
+      },
+      {
+        "as_written": "Caṇḍāla",
+        "label": "Caṃḍāla",
+        "node": "mbh:person/chamdala"
+      },
+      {
+        "as_written": "Candrasena",
+        "label": "Caṃdrasena",
+        "node": "mbh:person/chamdrasena"
+      },
+      {
+        "as_written": "Dambhodbhava",
+        "label": "Daṃbhodbhava",
+        "node": "mbh:person/dambhodbhava"
+      },
+      {
+        "as_written": "Daṇḍadhāra",
+        "label": "Daṃḍadhāra",
+        "node": "mbh:person/damdadhara"
+      },
+      {
+        "as_written": "Dantavakra",
+        "label": "Daṃtavakra",
+        "node": "mbh:person/damtavakra"
+      },
+      {
+        "as_written": "Dhundhumāra",
+        "label": "Dhuṃdhumāra",
+        "node": "mbh:person/dhumdhumara"
+      },
+      {
+        "as_written": "Ḍuṇḍubha",
+        "label": "Ḍuṃḍubha",
+        "node": "mbh:person/dumdubha"
+      },
+      {
+        "as_written": "Gandharvī",
+        "label": "Gaṃdharvī",
+        "node": "mbh:person/gamdharvi"
+      },
+      {
+        "as_written": "Gaṅgādvāra",
+        "label": "Gaṃgādvāra",
+        "node": "mbh:person/gamgadvara"
+      },
+      {
+        "as_written": "Hariścandra",
+        "label": "Hariścaṃdra",
+        "node": "mbh:person/harishchamdra"
+      },
+      {
+        "as_written": "Indradyumna",
+        "label": "Iṃdradyumna",
+        "node": "mbh:person/imdradyumna"
+      },
+      {
+        "as_written": "Indrasena",
+        "label": "Iṃdrasena",
+        "node": "mbh:person/imdrasena"
+      },
+      {
+        "as_written": "Indrota",
+        "label": "Iṃdrota",
+        "node": "mbh:person/imdrota"
+      },
+      {
+        "as_written": "Jalasandha",
+        "label": "Jalasaṃdha",
+        "node": "mbh:person/jalasamdha"
+      },
+      {
+        "as_written": "Jambha",
+        "label": "Jaṃbha",
+        "node": "mbh:person/jambha"
+      },
+      {
+        "as_written": "Jambuka",
+        "label": "Jaṃbuka",
+        "node": "mbh:person/jambuka"
+      },
+      {
+        "as_written": "Kāliṅga",
+        "label": "Kāliṃga",
+        "node": "mbh:person/kalimga"
+      },
+      {
+        "as_written": "Kamaṇḍalu",
+        "label": "Kamaṃḍalu",
+        "node": "mbh:person/kamamdalu"
+      },
+      {
+        "as_written": "Kāmboja",
+        "decision": "dec-006 (decided)",
+        "label": "Kāṃboja",
+        "node": "mbh:person/kamboja"
+      },
+      {
+        "as_written": "Kandarpa",
+        "label": "Kaṃdarpa",
+        "node": "mbh:person/kamdarpa"
+      },
+      {
+        "as_written": "Kaṅka",
+        "label": "Kaṃka",
+        "node": "mbh:person/kamka"
+      },
+      {
+        "as_written": "Karandhama",
+        "label": "Karaṃdhama",
+        "node": "mbh:person/karamdhama"
+      },
+      {
+        "as_written": "Kulinda",
+        "label": "Kuliṃda",
+        "node": "mbh:person/kulimda"
+      },
+      {
+        "as_written": "Kumbīnasī",
+        "label": "Kuṃbīnasī",
+        "node": "mbh:person/kumbinasi"
+      },
+      {
+        "as_written": "Kuṇḍadhāra",
+        "label": "Kuṃḍadhāra",
+        "node": "mbh:person/kumdadhara"
+      },
+      {
+        "as_written": "Madayantī",
+        "label": "Madayaṃtī",
+        "node": "mbh:person/madayamti-madayanti"
+      },
+      {
+        "as_written": "Mandapāla",
+        "label": "Maṃdapāla",
+        "node": "mbh:person/mamdapala"
+      },
+      {
+        "as_written": "Māṇḍavya",
+        "label": "Māṃḍavya",
+        "node": "mbh:person/mamdavya"
+      },
+      {
+        "as_written": "Mandodarī",
+        "label": "Maṃdodarī",
+        "node": "mbh:person/mamdodari"
+      },
+      {
+        "as_written": "Maṅkaṇaka",
+        "label": "Maṃkaṇaka",
+        "node": "mbh:person/mamkanaka"
+      },
+      {
+        "as_written": "Manvantara",
+        "label": "Manvaṃtara",
+        "node": "mbh:person/manvamtara"
+      },
+      {
+        "as_written": "Mārtaṇḍa",
+        "label": "Mārtaṃḍa",
+        "node": "mbh:person/martamda"
+      },
+      {
+        "as_written": "Muñjakeśa",
+        "label": "Muṃjakeśa",
+        "node": "mbh:person/mumjakesha"
+      },
+      {
+        "as_written": "Nandaka",
+        "label": "Naṃdaka",
+        "node": "mbh:person/namdaka"
+      },
+      {
+        "as_written": "Nandī",
+        "label": "Naṃdī",
+        "node": "mbh:person/namdi"
+      },
+      {
+        "as_written": "Nandinī",
+        "label": "Naṃdinī",
+        "node": "mbh:person/namdini"
+      },
+      {
+        "as_written": "Nikumbha",
+        "label": "Nikuṃbha",
+        "node": "mbh:person/nikumbha"
+      },
+      {
+        "as_written": "Pañcaśikha",
+        "label": "Paṃcaśikha",
+        "node": "mbh:person/pamchashikha"
+      },
+      {
+        "as_written": "Pāṇḍya",
+        "label": "Pāṃḍya",
+        "node": "mbh:person/pamdya"
+      },
+      {
+        "as_written": "Pauṇḍraka",
+        "label": "Pauṃḍraka",
+        "node": "mbh:person/paumdraka"
+      },
+      {
+        "as_written": "Pralamba",
+        "label": "Pralaṃba",
+        "node": "mbh:person/pralamba"
+      },
+      {
+        "as_written": "Prativindhya",
+        "label": "Prativiṃdhya",
+        "node": "mbh:person/prativimdhya-prativindhya"
+      },
+      {
+        "as_written": "Pulindā",
+        "label": "Puliṃdā",
+        "node": "mbh:person/pulimda"
+      },
+      {
+        "as_written": "Puṇḍra",
+        "label": "Puṃḍra",
+        "node": "mbh:person/pumdra"
+      },
+      {
+        "as_written": "Rantideva",
+        "label": "Raṃtideva",
+        "node": "mbh:person/ramtideva"
+      },
+      {
+        "as_written": "Rathantara",
+        "label": "Rathaṃtara",
+        "node": "mbh:person/rathamtara"
+      },
+      {
+        "as_written": "Ṛśyaśṛṅga",
+        "label": "Ṛśyaśṛṃga",
+        "node": "mbh:person/rishyashrimga"
+      },
+      {
+        "as_written": "Rukmāṅgada",
+        "label": "Rukmāṃgada",
+        "node": "mbh:person/rukmamgada"
+      },
+      {
+        "as_written": "Sāṅkṛti",
+        "label": "Sāṃkṛti",
+        "node": "mbh:person/samkriti"
+      },
+      {
+        "as_written": "Senābindu",
+        "label": "Senābiṃdu",
+        "node": "mbh:person/senabimdu"
+      },
+      {
+        "as_written": "Śambara",
+        "label": "Śaṃbara",
+        "node": "mbh:person/shambara"
+      },
+      {
+        "as_written": "Śāṇḍilya",
+        "label": "Śāṃḍilya",
+        "node": "mbh:person/shamdilya"
+      },
+      {
+        "as_written": "Śaśabindu",
+        "label": "Śaśabiṃdu",
+        "node": "mbh:person/shashabimdu"
+      },
+      {
+        "as_written": "Śatruñjaya",
+        "label": "Śatruṃjaya",
+        "node": "mbh:person/shatrumjaya"
+      },
+      {
+        "as_written": "Śṛṅgī",
+        "label": "Śṛṃgī",
+        "node": "mbh:person/shrimgi"
+      },
+      {
+        "as_written": "Śṛṅgin",
+        "label": "Śṛṃgin",
+        "node": "mbh:person/shrimgin"
+      },
+      {
+        "as_written": "Śrutānta",
+        "label": "Śrutāṃta",
+        "node": "mbh:person/shrutamta"
+      },
+      {
+        "as_written": "Śubhāṅgī",
+        "label": "Śubhāṃgī",
+        "node": "mbh:person/shubhamgi"
+      },
+      {
+        "as_written": "Sīmantonnayana",
+        "label": "Sīmaṃtonnayana",
+        "node": "mbh:person/simamtonnayana"
+      },
+      {
+        "as_written": "Skanda",
+        "label": "Skaṃda",
+        "node": "mbh:person/skamda"
+      },
+      {
+        "as_written": "Stambamitra",
+        "label": "Staṃbamitra",
+        "node": "mbh:person/stambamitra"
+      },
+      {
+        "as_written": "Sumaṇḍala",
+        "label": "Sumaṃḍala",
+        "node": "mbh:person/sumamdala"
+      },
+      {
+        "as_written": "Sunda",
+        "label": "Suṃda",
+        "node": "mbh:person/sumda"
+      },
+      {
+        "as_written": "Sunandā",
+        "label": "Sunaṃdā",
+        "node": "mbh:person/sunamda"
+      },
+      {
+        "as_written": "Taṇḍi",
+        "label": "Taṃḍi",
+        "node": "mbh:person/tamdi"
+      },
+      {
+        "as_written": "Tāṇḍya",
+        "label": "Tāṃḍya",
+        "node": "mbh:person/tamdya"
+      },
+      {
+        "as_written": "Timiṅgila",
+        "label": "Timiṃgila",
+        "node": "mbh:person/timimgila"
+      },
+      {
+        "as_written": "Tumburu",
+        "label": "Tuṃburu",
+        "node": "mbh:person/tumburu"
+      },
+      {
+        "as_written": "Upasunda",
+        "label": "Upasuṃda",
+        "node": "mbh:person/upasumda"
+      },
+      {
+        "as_written": "Vibhāṇḍaka",
+        "label": "Vibhāṃḍaka",
+        "node": "mbh:person/vibhamdaka"
+      },
+      {
+        "as_written": "Vikuṇṭhana",
+        "label": "Vikuṃṭhana",
+        "node": "mbh:person/vikumthana-vikunthana"
+      },
+      {
+        "as_written": "Vinda",
+        "label": "Viṃda",
+        "node": "mbh:person/vimda"
+      },
+      {
+        "as_written": "Vivindhya",
+        "label": "Viviṃdhya",
+        "node": "mbh:person/vivimdhya"
+      },
+      {
+        "as_written": "Vṛndāraka",
+        "label": "Vṛṃdāraka",
+        "node": "mbh:person/vrimdaraka"
+      },
+      {
+        "as_written": "Andhakāraka",
+        "label": "Aṃdhakāraka",
+        "node": "mbh:place/amdhakaraka"
+      },
+      {
+        "as_written": "Andhra",
+        "label": "Aṃdhra",
+        "node": "mbh:place/amdhra"
+      },
+      {
+        "as_written": "Añjana",
+        "label": "Aṃjana",
+        "node": "mbh:place/amjana"
+      },
+      {
+        "as_written": "Arantuka",
+        "label": "Araṃtuka",
+        "node": "mbh:place/aramtuka"
+      },
+      {
+        "as_written": "Bhṛgutuṅga",
+        "label": "Bhṛgutuṃga",
+        "node": "mbh:place/bhrigutumga"
+      },
+      {
+        "as_written": "Campā",
+        "label": "Caṃpā",
+        "node": "mbh:place/champa"
+      },
+      {
+        "as_written": "Gaṇḍakī",
+        "label": "Gaṃḍakī",
+        "node": "mbh:place/gamdaki"
+      },
+      {
+        "as_written": "Hiraṇyabindu",
+        "label": "Hiraṇyabiṃdu",
+        "node": "mbh:place/hiranyabimdu"
+      },
+      {
+        "as_written": "Jambūdvīpa",
+        "label": "Jaṃbūdvīpa",
+        "node": "mbh:place/jambudvipa"
+      },
+      {
+        "as_written": "Kālañjara",
+        "label": "Kālaṃjara",
+        "node": "mbh:place/kalamjara"
+      },
+      {
+        "as_written": "Kimpuruṣa",
+        "label": "Kiṃpuruṣa",
+        "node": "mbh:place/kimpurusha"
+      },
+      {
+        "as_written": "Krauñca",
+        "label": "Krauṃca",
+        "node": "mbh:place/kraumcha"
+      },
+      {
+        "as_written": "Krauñcadvīpa",
+        "label": "Krauṃcadvīpa",
+        "node": "mbh:place/kraumchadvipa"
+      },
+      {
+        "as_written": "Kuṇḍina",
+        "label": "Kuṃḍina",
+        "node": "mbh:place/kumdina"
+      },
+      {
+        "as_written": "Kurujāṅgala",
+        "label": "Kurujāṃgala",
+        "node": "mbh:place/kurujamgala"
+      },
+      {
+        "as_written": "Mākandī",
+        "label": "Mākaṃdī",
+        "node": "mbh:place/makamdi"
+      },
+      {
+        "as_written": "Mandākinī",
+        "label": "Maṃdākinī",
+        "node": "mbh:place/mamdakini"
+      },
+      {
+        "as_written": "Mandara",
+        "label": "Maṃdara",
+        "node": "mbh:place/mamdara"
+      },
+      {
+        "as_written": "Meghasandhi",
+        "label": "Meghasaṃdhi",
+        "node": "mbh:place/meghasamdhi"
+      },
+      {
+        "as_written": "Mucukunda",
+        "label": "Mucukuṃda",
+        "node": "mbh:place/muchukumda"
+      },
+      {
+        "as_written": "Nandana",
+        "label": "Naṃdana",
+        "node": "mbh:place/namdana"
+      },
+      {
+        "as_written": "Puñjikasthalā",
+        "label": "Puṃjikasthalā",
+        "node": "mbh:place/pumjikasthala"
+      },
+      {
+        "as_written": "Saugandhika",
+        "label": "Saugaṃdhika",
+        "node": "mbh:place/saugamdhika"
+      },
+      {
+        "as_written": "Śarabhaṅga",
+        "label": "Śarabhaṃga",
+        "node": "mbh:place/sharabhamga"
+      },
+      {
+        "as_written": "Śataśṛṅga",
+        "label": "Śataśṛṃga",
+        "node": "mbh:place/shatashrimga"
+      },
+      {
+        "as_written": "Śṛṅgavat",
+        "label": "Śṛṃgavat",
+        "node": "mbh:place/shrimgavat"
+      },
+      {
+        "as_written": "Śṛṅgaverapura",
+        "label": "Śṛṃgaverapura",
+        "node": "mbh:place/shrimgaverapura"
+      },
+      {
+        "as_written": "Sindhudvīpa",
+        "label": "Siṃdhudvīpa",
+        "node": "mbh:place/simdhudvipa"
+      },
+      {
+        "as_written": "Tuṅgaka",
+        "label": "Tuṃgaka",
+        "node": "mbh:place/tumgaka"
+      },
+      {
+        "as_written": "Ujjayanta",
+        "label": "Ujjayaṃta",
+        "node": "mbh:place/ujjayamta"
+      },
+      {
+        "as_written": "Vindhya",
+        "label": "Viṃdhya",
+        "node": "mbh:place/vimdhya"
+      },
+      {
+        "as_written": "Ahaṅkāra",
+        "label": "Ahaṃkāra",
+        "node": "mbh:concept/ahamkara"
+      },
+      {
+        "as_written": "Āsurī sampad",
+        "label": "Āsurī saṃpad",
+        "node": "mbh:concept/asuri-sampad"
+      },
+      {
+        "as_written": "Daivī sampad",
+        "label": "Daivī saṃpad",
+        "node": "mbh:concept/daivi-sampad"
+      },
+      {
+        "as_written": "Lokasaṅgraha",
+        "label": "Lokasaṃgraha",
+        "node": "mbh:concept/lokasamgraha"
+      },
+      {
+        "as_written": "Sāṅkhya",
+        "label": "Sāṃkhya",
+        "node": "mbh:concept/samkhya"
+      },
+      {
+        "as_written": "Varṇasaṅkara",
+        "label": "Varṇasaṃkara",
+        "node": "mbh:concept/varnasamkara"
+      },
+      {
+        "as_written": "Pāṇḍu and Kindama: may a king kill a mating deer?",
+        "label": "Pāṇḍu and Kiṃdama: may a king kill a mating deer?",
+        "node": "mbh:conflict/pandu-kindama-hunting"
+      },
+      {
+        "as_written": "Śantanu's desire versus his heir's right",
+        "label": "Śaṃtanu's desire versus his heir's right",
+        "node": "mbh:conflict/shamtanu-desire-vs-heir"
+      },
+      {
+        "as_written": "Kindama's curse on Pāṇḍu",
+        "label": "Kiṃdama's curse on Pāṇḍu",
+        "node": "mbh:curse/kindama-curse-on-pandu"
+      },
+      {
+        "as_written": "Birth of Śantanu",
+        "label": "Birth of Śaṃtanu",
+        "node": "mbh:event/birth-of-shamtanu"
+      },
+      {
+        "as_written": "Death of Kindama",
+        "label": "Death of Kiṃdama",
+        "node": "mbh:event/death-of-kindama"
+      },
+      {
+        "as_written": "Draupadī's partiality for Dhanañjaya",
+        "label": "Draupadī's partiality for Dhanaṃjaya",
+        "node": "mbh:event/draupadi-partiality-for-arjuna"
+      },
+      {
+        "as_written": "Gaṅgā returns Devavrata to Śantanu",
+        "label": "Gaṅgā returns Devavrata to Śaṃtanu",
+        "node": "mbh:event/ganga-returns-devavrata-to-shamtanu"
+      },
+      {
+        "as_written": "Kindama takes the form of a deer",
+        "label": "Kiṃdama takes the form of a deer",
+        "node": "mbh:event/kindama-takes-deer-form"
+      },
+      {
+        "as_written": "Marriage of Śantanu and Satyavatī",
+        "label": "Marriage of Śaṃtanu and Satyavatī",
+        "node": "mbh:event/marriage-of-shamtanu-and-satyavati"
+      },
+      {
+        "as_written": "Pāṇḍu shoots Kindama",
+        "label": "Pāṇḍu shoots Kiṃdama",
+        "node": "mbh:event/pandu-shoots-kindama"
+      },
+      {
+        "as_written": "Sampāti and Jaṭāyu's rival flight to the sun",
+        "label": "Saṃpāti and Jaṭāyu's rival flight to the sun",
+        "node": "mbh:event/sampati-jatayu-sun-flight"
+      },
+      {
+        "as_written": "Śantanu meets the fisher-maiden by the Yamunā",
+        "label": "Śaṃtanu meets the fisher-maiden by the Yamunā",
+        "node": "mbh:event/shamtanu-meets-satyavati"
+      },
+      {
+        "as_written": "The monkeys meet Sampāti",
+        "label": "The monkeys meet Saṃpāti",
+        "node": "mbh:event/vanaras-meet-sampati"
+      },
+      {
+        "as_written": "Ahampāti",
+        "label": "Ahaṃpāti",
+        "node": "mbh:person/ahampati"
+      },
+      {
+        "as_written": "Sampāti",
+        "label": "Saṃpāti",
+        "node": "mbh:person/sampati"
+      },
+      {
+        "as_written": "Monkeys' resolve to fast unto death (anaśanasaṅkalpa)",
+        "label": "Monkeys' resolve to fast unto death (anaśanasaṃkalpa)",
+        "node": "mbh:vow/vanaras-fast-unto-death"
+      },
+      {
+        "as_written": "Jarāsandha",
+        "label": "Jarāsaṃdha",
+        "node": "mbh:person/jarasamdha"
+      },
+      {
+        "as_written": "Śantanu",
+        "label": "Śaṃtanu",
+        "node": "mbh:person/shamtanu"
+      },
+      {
+        "as_written": "Vaiśampāyana",
+        "label": "Vaiśaṃpāyana",
+        "node": "mbh:person/vaishampayana"
+      },
+      {
+        "as_written": "Aindra",
+        "label": "Aiṃdra",
+        "node": "ram:object/aimdra"
+      },
+      {
+        "as_written": "Ambarīṣa",
+        "label": "Aṃbarīṣa",
+        "node": "ram:person/ambarisha"
+      },
+      {
+        "as_written": "Asamañja",
+        "label": "Asamaṃja",
+        "node": "ram:person/asamamja"
+      },
+      {
+        "as_written": "Dundubhi",
+        "label": "Duṃdubhi",
+        "node": "ram:person/dumdubhi"
+      },
+      {
+        "as_written": "Gandharva",
+        "label": "Gaṃdharva",
+        "node": "ram:person/gamdharva"
+      },
+      {
+        "as_written": "Gandharvī",
+        "label": "Gaṃdharvī",
+        "node": "ram:person/gamdharvi"
+      },
+      {
+        "as_written": "Mainda",
+        "label": "Maiṃda",
+        "node": "ram:person/maimda"
+      },
+      {
+        "as_written": "Nikumbha",
+        "label": "Nikuṃbha",
+        "node": "ram:person/nikumbha"
+      },
+      {
+        "as_written": "Pratindhaka",
+        "label": "Pratiṃdhaka",
+        "node": "ram:person/pratimdhaka"
+      },
+      {
+        "as_written": "Skanda",
+        "label": "Skaṃda",
+        "node": "ram:person/skamda"
+      },
+      {
+        "as_written": "Sunda",
+        "label": "Suṃda",
+        "node": "ram:person/sumda"
+      },
+      {
+        "as_written": "Triśaṅku",
+        "label": "Triśaṃku",
+        "node": "ram:person/trishamku"
+      },
+      {
+        "as_written": "Jambūdvīpa",
+        "label": "Jaṃbūdvīpa",
+        "node": "ram:place/jambudvipa"
+      },
+      {
+        "as_written": "Mandākinī",
+        "label": "Maṃdākinī",
+        "node": "ram:place/mamdakini"
+      },
+      {
+        "as_written": "Mandara",
+        "label": "Maṃdara",
+        "node": "ram:place/mamdara"
+      },
+      {
+        "as_written": "sāntapanāgneyam",
+        "label": "sāṃtapanāgneyam",
+        "node": "veda:ascription/samtapanagneyam"
+      },
+      {
+        "as_written": "4-p. saṅkṛti",
+        "label": "4-p. saṃkṛti",
+        "node": "veda:meter/4-p-samkriti"
+      },
+      {
+        "as_written": "Bhṛgvaṅgiras (parasparañcittaikīkaraṇaḥ)",
+        "label": "Bhṛgvaṅgiras (parasparaṃcittaikīkaraṇaḥ)",
+        "node": "veda:person/bhrigvangiras-parasparamchittaikikaranah"
+      },
+      {
+        "as_written": "Kāyasampat",
+        "label": "Kāyasaṃpat",
+        "node": "yoga:concept/kayasampat"
+      },
+      {
+        "as_written": "Prasaṅkhyāna",
+        "label": "Prasaṃkhyāna",
+        "node": "yoga:concept/prasankhyana"
+      }
+    ],
+    "soft:by-name-multi-book": [
+      {
+        "books": [
+          1,
+          3,
+          7
+        ],
+        "label": "Agniveśya",
+        "node": "mbh:person/agniveshya"
+      },
+      {
+        "books": [
+          5,
+          13,
+          14
+        ],
+        "label": "Ahalyā",
+        "node": "mbh:person/ahalya"
+      },
+      {
+        "books": [
+          2,
+          3,
+          5,
+          16
+        ],
+        "label": "Āhuka",
+        "node": "mbh:person/ahuka"
+      },
+      {
+        "books": [
+          3,
+          5
+        ],
+        "label": "Akṛtavraṇa",
+        "node": "mbh:person/akritavrana"
+      },
+      {
+        "books": [
+          1,
+          2,
+          16
+        ],
+        "label": "Akrūra",
+        "node": "mbh:person/akrura"
+      },
+      {
+        "books": [
+          1,
+          4,
+          5,
+          6,
+          7,
+          14
+        ],
+        "label": "Akṣauhiṇī",
+        "node": "mbh:person/akshauhini"
+      },
+      {
+        "books": [
+          1,
+          4,
+          6,
+          7,
+          13
+        ],
+        "label": "Alaṃbusa",
+        "node": "mbh:person/alambusa"
+      },
+      {
+        "books": [
+          12,
+          14
+        ],
+        "decision": "dec-002 (decided)",
+        "label": "Alarka",
+        "node": "mbh:person/alarka"
+      },
+      {
+        "books": [
+          7,
+          8,
+          9,
+          15
+        ],
+        "label": "Alāyudha",
+        "node": "mbh:person/alayudha"
+      },
+      {
+        "books": [
+          3,
+          13
+        ],
+        "label": "Amarāvatī",
+        "node": "mbh:person/amaravati"
+      },
+      {
+        "books": [
+          2,
+          6,
+          7
+        ],
+        "label": "Aṃbaṣṭha",
+        "node": "mbh:person/ambashtha"
+      },
+      {
+        "books": [
+          3,
+          7
+        ],
+        "label": "Aṃgada",
+        "node": "mbh:person/amgada-angada"
+      },
+      {
+        "books": [
+          1,
+          3,
+          5,
+          7,
+          9,
+          12,
+          13
+        ],
+        "label": "Aṃgirā",
+        "node": "mbh:person/amgira"
+      },
+      {
+        "books": [
+          6,
+          7
+        ],
+        "label": "Anuviṃda",
+        "node": "mbh:person/anuvimda-anuvinda"
+      },
+      {
+        "books": [
+          1,
+          2,
+          3,
+          5,
+          7,
+          12,
+          13,
+          14
+        ],
+        "decision": "dec-004 (decided)",
+        "label": "Arghya",
+        "node": "mbh:person/arghya"
+      },
+      {
+        "books": [
+          1,
+          3,
+          9,
+          13
+        ],
+        "label": "Ārṣṭiṣeṇa",
+        "node": "mbh:person/arshtishena"
+      },
+      {
+        "books": [
+          6,
+          8,
+          9
+        ],
+        "label": "Ārtāyani",
+        "node": "mbh:person/artayani"
+      },
+      {
+        "books": [
+          1,
+          3,
+          6,
+          7,
+          9,
+          13
+        ],
+        "label": "Aruṃdhatī",
+        "node": "mbh:person/arumdhati"
+      },
+      {
+        "books": [
+          3,
+          12
+        ],
+        "label": "Asamaṃjā",
+        "node": "mbh:person/asamamja"
+      },
+      {
+        "books": [
+          1,
+          3,
+          5,
+          13
+        ],
+        "label": "Aṣṭaka",
+        "node": "mbh:person/ashtaka"
+      },
+      {
+        "books": [
+          3,
+          13
+        ],
+        "label": "Aṣṭāvakra",
+        "node": "mbh:person/ashtavakra"
+      },
+      {
+        "books": [
+          1,
+          3
+        ],
+        "label": "Aśvapati",
+        "node": "mbh:person/ashvapati"
+      },
+      {
+        "books": [
+          1,
+          3,
+          5,
+          6,
+          7,
+          8
+        ],
+        "label": "Atiratha",
+        "node": "mbh:person/atiratha"
+      },
+      {
+        "books": [
+          1,
+          3,
+          12,
+          13
+        ],
+        "label": "Atri",
+        "node": "mbh:person/atri"
+      },
+      {
+        "books": [
+          1,
+          3
+        ],
+        "label": "Aurva",
+        "node": "mbh:person/aurva"
+      },
+      {
+        "books": [
+          1,
+          2,
+          3,
+          6,
+          7,
+          8,
+          12,
+          13,
+          18
+        ],
+        "label": "Bhagīratha",
+        "node": "mbh:person/bhagiratha"
+      },
+      {
+        "books": [
+          1,
+          6,
+          7
+        ],
+        "label": "Bhīmaratha",
+        "node": "mbh:person/bhimaratha"
+      },
+      {
+        "books": [
+          2,
+          5,
+          12
+        ],
+        "label": "Bhīṣmaka",
+        "node": "mbh:person/bhishmaka"
+      },
+      {
+        "books": [
+          2,
+          5,
+          12
+        ],
+        "label": "Bhūridyumna",
+        "node": "mbh:person/bhuridyumna"
+      },
+      {
+        "books": [
+          2,
+          12
+        ],
+        "label": "Brahmadatta",
+        "node": "mbh:person/brahmadatta"
+      },
+      {
+        "books": [
+          1,
+          3
+        ],
+        "label": "Brahmarṣi",
+        "node": "mbh:person/brahmarshi"
+      },
+      {
+        "books": [
+          1,
+          7
+        ],
+        "label": "Bṛhatkṣatra",
+        "node": "mbh:person/brihatkshatra"
+      },
+      {
+        "books": [
+          5,
+          12,
+          13,
+          14
+        ],
+        "label": "Caṃḍāla",
+        "node": "mbh:person/chamdala"
+      },
+      {
+        "books": [
+          1,
+          2
+        ],
+        "label": "Caṃdrasena",
+        "node": "mbh:person/chamdrasena"
+      },
+      {
+        "books": [
+          9,
+          12
+        ],
+        "label": "Cārvāka",
+        "node": "mbh:person/charvaka"
+      },
+      {
+        "books": [
+          2,
+          5,
+          6,
+          7,
+          9
+        ],
+        "label": "Cekitāna",
+        "node": "mbh:person/chekitana"
+      },
+      {
+        "books": [
+          2,
+          3,
+          6
+        ],
+        "label": "Citraratha",
+        "node": "mbh:person/chitraratha"
+      },
+      {
+        "books": [
+          3,
+          9
+        ],
+        "label": "Dadhīca",
+        "node": "mbh:person/dadhicha"
+      },
+      {
+        "books": [
+          2,
+          3,
+          9
+        ],
+        "label": "Dālbhya",
+        "node": "mbh:person/dalbhya"
+      },
+      {
+        "books": [
+          1,
+          3,
+          6
+        ],
+        "label": "Damana",
+        "node": "mbh:person/damana"
+      },
+      {
+        "books": [
+          1,
+          2,
+          7,
+          8
+        ],
+        "label": "Daṃḍadhāra",
+        "node": "mbh:person/damdadhara"
+      },
+      {
+        "books": [
+          1,
+          7
+        ],
+        "label": "Devaka",
+        "node": "mbh:person/devaka"
+      },
+      {
+        "books": [
+          1,
+          2,
+          3,
+          6,
+          9,
+          12,
+          13,
+          14
+        ],
+        "label": "Devala",
+        "node": "mbh:person/devala"
+      },
+      {
+        "books": [
+          1,
+          13
+        ],
+        "label": "Devaśarman",
+        "node": "mbh:person/devasharman"
+      },
+      {
+        "books": [
+          12,
+          14
+        ],
+        "label": "Devasthāna",
+        "node": "mbh:person/devasthana"
+      },
+      {
+        "books": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12,
+          13,
+          15
+        ],
+        "label": "Dhaumya",
+        "node": "mbh:person/dhaumya"
+      },
+      {
+        "books": [
+          3,
+          7,
+          12,
+          13
+        ],
+        "label": "Dhuṃdhumāra",
+        "node": "mbh:person/dhumdhumara"
+      },
+      {
+        "books": [
+          3,
+          5,
+          12,
+          13
+        ],
+        "label": "Dilīpa",
+        "node": "mbh:person/dilipa"
+      },
+      {
+        "books": [
+          1,
+          12,
+          13
+        ],
+        "label": "Dīrghatamā",
+        "node": "mbh:person/dirghatama"
+      },
+      {
+        "books": [
+          1,
+          3,
+          5,
+          12
+        ],
+        "label": "Diti",
+        "node": "mbh:person/diti"
+      },
+      {
+        "books": [
+          2,
+          5,
+          13
+        ],
+        "label": "Divodāsa",
+        "node": "mbh:person/divodasa"
+      },
+      {
+        "books": [
+          1,
+          7,
+          9
+        ],
+        "label": "Drumasena",
+        "node": "mbh:person/drumasena"
+      },
+      {
+        "books": [
+          1,
+          6,
+          7,
+          8,
+          9,
+          12
+        ],
+        "label": "Durmarṣaṇa",
+        "node": "mbh:person/durmarshana"
+      },
+      {
+        "books": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          11,
+          12
+        ],
+        "label": "Durmukha",
+        "node": "mbh:person/durmukha"
+      },
+      {
+        "books": [
+          6,
+          7,
+          9
+        ],
+        "label": "Durviṣaha",
+        "node": "mbh:person/durvishaha"
+      },
+      {
+        "books": [
+          1,
+          6,
+          7
+        ],
+        "label": "Duṣkarṇa",
+        "node": "mbh:person/dushkarna"
+      },
+      {
+        "books": [
+          3,
+          12
+        ],
+        "label": "Dyumatsena",
+        "node": "mbh:person/dyumatsena"
+      },
+      {
+        "books": [
+          3,
+          5,
+          9,
+          12,
+          13
+        ],
+        "label": "Gādhi",
+        "node": "mbh:person/gadhi"
+      },
+      {
+        "books": [
+          3,
+          5,
+          12,
+          13
+        ],
+        "label": "Gālava",
+        "node": "mbh:person/galava"
+      },
+      {
+        "books": [
+          1,
+          3,
+          4
+        ],
+        "label": "Gaṃdharvī",
+        "node": "mbh:person/gamdharvi"
+      },
+      {
+        "books": [
+          3,
+          13,
+          15
+        ],
+        "label": "Gaṃgādvāra",
+        "node": "mbh:person/gamgadvara"
+      },
+      {
+        "books": [
+          7,
+          9,
+          12
+        ],
+        "label": "Garga",
+        "node": "mbh:person/garga"
+      },
+      {
+        "books": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          9,
+          12,
+          13
+        ],
+        "label": "Gaya",
+        "node": "mbh:person/gaya"
+      },
+      {
+        "books": [
+          1,
+          3,
+          9,
+          12,
+          13
+        ],
+        "label": "Ghṛtācī",
+        "node": "mbh:person/ghritachi"
+      },
+      {
+        "books": [
+          1,
+          10,
+          14
+        ],
+        "label": "Giriśa",
+        "node": "mbh:person/girisha"
+      },
+      {
+        "books": [
+          12,
+          13
+        ],
+        "label": "Goloka",
+        "node": "mbh:person/goloka"
+      },
+      {
+        "books": [
+          1,
+          5
+        ],
+        "label": "Gomukha",
+        "node": "mbh:person/gomukha"
+      },
+      {
+        "books": [
+          6,
+          7
+        ],
+        "label": "Govāsana",
+        "node": "mbh:person/govasana-govasanas"
+      },
+      {
+        "books": [
+          1,
+          3,
+          9,
+          12,
+          13
+        ],
+        "label": "Guha",
+        "node": "mbh:person/guha"
+      },
+      {
+        "books": [
+          3,
+          5,
+          12,
+          13
+        ],
+        "label": "Haihaya",
+        "node": "mbh:person/haihaya"
+      },
+      {
+        "books": [
+          2,
+          12,
+          13
+        ],
+        "label": "Hariścaṃdra",
+        "node": "mbh:person/harishchamdra"
+      },
+      {
+        "books": [
+          3,
+          12,
+          13
+        ],
+        "label": "Hārīta",
+        "node": "mbh:person/harita"
+      },
+      {
+        "books": [
+          5,
+          13
+        ],
+        "label": "Haryaśva",
+        "node": "mbh:person/haryashva"
+      },
+      {
+        "books": [
+          13,
+          14
+        ],
+        "label": "Havi",
+        "node": "mbh:person/havi"
+      },
+      {
+        "books": [
+          5,
+          12
+        ],
+        "label": "Hayagrīva",
+        "node": "mbh:person/hayagriva"
+      },
+      {
+        "books": [
+          7,
+          9,
+          12
+        ],
+        "label": "Hiraṇyākṣa",
+        "node": "mbh:person/hiranyaksha"
+      },
+      {
+        "books": [
+          3,
+          5
+        ],
+        "label": "Hotravāhana",
+        "node": "mbh:person/hotravahana"
+      },
+      {
+        "books": [
+          1,
+          2,
+          3
+        ],
+        "label": "Iṃdrasena",
+        "node": "mbh:person/imdrasena"
+      },
+      {
+        "books": [
+          9,
+          12
+        ],
+        "label": "Jaigīṣavya",
+        "node": "mbh:person/jaigishavya"
+      },
+      {
+        "books": [
+          1,
+          5,
+          6,
+          7,
+          8,
+          9,
+          11
+        ],
+        "label": "Jalasaṃdha",
+        "node": "mbh:person/jalasamdha"
+      },
+      {
+        "books": [
+          3,
+          5,
+          7,
+          8,
+          9
+        ],
+        "label": "Jaṃbha",
+        "node": "mbh:person/jambha"
+      },
+      {
+        "books": [
+          1,
+          3,
+          4,
+          7,
+          12,
+          14
+        ],
+        "label": "Jaṭāsura",
+        "node": "mbh:person/jatasura"
+      },
+      {
+        "books": [
+          6,
+          7,
+          8,
+          12
+        ],
+        "label": "Kaikeya",
+        "node": "mbh:person/kaikeya"
+      },
+      {
+        "books": [
+          1,
+          12
+        ],
+        "label": "Kaiṭabha",
+        "node": "mbh:person/kaitabha"
+      },
+      {
+        "books": [
+          6,
+          11
+        ],
+        "label": "Kāliṃga",
+        "node": "mbh:person/kalimga"
+      },
+      {
+        "books": [
+          1,
+          3,
+          5,
+          6,
+          7,
+          12,
+          13
+        ],
+        "decision": "dec-006 (decided)",
+        "label": "Kāṃboja",
+        "node": "mbh:person/kamboja"
+      },
+      {
+        "books": [
+          3,
+          6
+        ],
+        "label": "Kaṃdarpa",
+        "node": "mbh:person/kamdarpa"
+      },
+      {
+        "books": [
+          1,
+          2,
+          4,
+          6,
+          7,
+          8,
+          13
+        ],
+        "label": "Kaṃka",
+        "node": "mbh:person/kamka"
+      },
+      {
+        "books": [
+          1,
+          3,
+          5,
+          6,
+          12,
+          13
+        ],
+        "label": "Kapila",
+        "node": "mbh:person/kapila"
+      },
+      {
+        "books": [
+          12,
+          14
+        ],
+        "label": "Karāla",
+        "node": "mbh:person/karala"
+      },
+      {
+        "books": [
+          1,
+          13,
+          14
+        ],
+        "label": "Karaṃdhama",
+        "node": "mbh:person/karamdhama"
+      },
+      {
+        "books": [
+          1,
+          3,
+          16
+        ],
+        "label": "Karkoṭaka",
+        "node": "mbh:person/karkotaka"
+      },
+      {
+        "books": [
+          1,
+          5,
+          6,
+          7,
+          9
+        ],
+        "label": "Karṇikāra",
+        "node": "mbh:person/karnikara"
+      },
+      {
+        "books": [
+          2,
+          3,
+          5,
+          7,
+          13
+        ],
+        "label": "Kārtavīrya",
+        "node": "mbh:person/kartavirya"
+      },
+      {
+        "books": [
+          1,
+          2,
+          3,
+          5,
+          6,
+          7,
+          9,
+          13
+        ],
+        "label": "Kārttikeya",
+        "node": "mbh:person/karttikeya"
+      },
+      {
+        "books": [
+          1,
+          2,
+          6,
+          7,
+          8
+        ],
+        "label": "Karūṣa",
+        "node": "mbh:person/karusha"
+      },
+      {
+        "books": [
+          1,
+          2,
+          3,
+          5,
+          7,
+          9,
+          12,
+          13,
+          14
+        ],
+        "label": "Kāśyapa",
+        "node": "mbh:person/kashyapa"
+      },
+      {
+        "books": [
+          1,
+          3,
+          14
+        ],
+        "label": "Keśī",
+        "node": "mbh:person/keshi-keshi"
+      },
+      {
+        "books": [
+          3,
+          5
+        ],
+        "label": "Keśinī",
+        "node": "mbh:person/keshini"
+      },
+      {
+        "books": [
+          4,
+          6,
+          7,
+          8,
+          9,
+          13
+        ],
+        "label": "Kiṃśuka",
+        "node": "mbh:person/kimshuka"
+      },
+      {
+        "books": [
+          1,
+          2,
+          3,
+          5,
+          7,
+          8,
+          16
+        ],
+        "label": "Krātha",
+        "node": "mbh:person/kratha"
+      },
+      {
+        "books": [
+          1,
+          2,
+          9,
+          12,
+          13
+        ],
+        "label": "Kratu",
+        "node": "mbh:person/kratu"
+      },
+      {
+        "books": [
+          1,
+          2
+        ],
+        "label": "Kṛtavīrya",
+        "node": "mbh:person/kritavirya"
+      },
+      {
+        "books": [
+          3,
+          9,
+          13
+        ],
+        "label": "Kṛttikā",
+        "node": "mbh:person/krittika"
+      },
+      {
+        "books": [
+          3,
+          5,
+          17
+        ],
+        "label": "Krodhavaśā",
+        "node": "mbh:person/krodhavasha"
+      },
+      {
+        "books": [
+          6,
+          7,
+          8
+        ],
+        "label": "Kṣatradeva",
+        "node": "mbh:person/kshatradeva"
+      },
+      {
+        "books": [
+          6,
+          7
+        ],
+        "label": "Kṣatradharman",
+        "node": "mbh:person/kshatradharman"
+      },
+      {
+        "books": [
+          7,
+          8
+        ],
+        "label": "Kṣemadhūrti",
+        "node": "mbh:person/kshemadhurti"
+      },
+      {
+        "books": [
+          12,
+          14
+        ],
+        "label": "Kṣupa",
+        "node": "mbh:person/kshupa"
+      },
+      {
+        "books": [
+          6,
+          12
+        ],
+        "label": "Kuṃḍadhāra",
+        "node": "mbh:person/kumdadhara"
+      },
+      {
+        "books": [
+          2,
+          12
+        ],
+        "label": "Kuśasthalī",
+        "node": "mbh:person/kushasthali"
+      },
+      {
+        "books": [
+          1,
+          2,
+          5,
+          12,
+          13
+        ],
+        "label": "Kuśika",
+        "node": "mbh:person/kushika"
+      },
+      {
+        "books": [
+          1,
+          12,
+          14
+        ],
+        "label": "Madayaṃtī",
+        "node": "mbh:person/madayamti-madayanti"
+      },
+      {
+        "books": [
+          5,
+          9
+        ],
+        "label": "Mādhavī",
+        "node": "mbh:person/madhavi"
+      },
+      {
+        "books": [
+          1,
+          3,
+          6,
+          10,
+          13
+        ],
+        "label": "Maghavat",
+        "node": "mbh:person/maghavat"
+      },
+      {
+        "books": [
+          2,
+          3,
+          9,
+          12
+        ],
+        "label": "Mahāsena",
+        "node": "mbh:person/mahasena"
+      },
+      {
+        "books": [
+          3,
+          14
+        ],
+        "label": "Māheśvarī",
+        "node": "mbh:person/maheshvari"
+      },
+      {
+        "books": [
+          3,
+          7,
+          9
+        ],
+        "label": "Mahiṣa",
+        "node": "mbh:person/mahisha"
+      },
+      {
+        "books": [
+          6,
+          9
+        ],
+        "label": "Mahodara",
+        "node": "mbh:person/mahodara"
+      },
+      {
+        "books": [
+          2,
+          3,
+          13
+        ],
+        "label": "Maitreya",
+        "node": "mbh:person/maitreya"
+      },
+      {
+        "books": [
+          2,
+          3,
+          5,
+          6,
+          7,
+          8
+        ],
+        "label": "Mālava",
+        "node": "mbh:person/malava"
+      },
+      {
+        "books": [
+          1,
+          12
+        ],
+        "label": "Māṃḍavya",
+        "node": "mbh:person/mamdavya"
+      },
+      {
+        "books": [
+          3,
+          9
+        ],
+        "label": "Maṃdodarī",
+        "node": "mbh:person/mamdodari"
+      },
+      {
+        "books": [
+          3,
+          9
+        ],
+        "label": "Maṃkaṇaka",
+        "node": "mbh:person/mamkanaka"
+      },
+      {
+        "books": [
+          2,
+          3,
+          12,
+          14
+        ],
+        "label": "Maṇibhadra",
+        "node": "mbh:person/manibhadra"
+      },
+      {
+        "books": [
+          1,
+          2,
+          12,
+          13
+        ],
+        "label": "Marīci",
+        "node": "mbh:person/marichi"
+      },
+      {
+        "books": [
+          1,
+          12
+        ],
+        "label": "Mārtaṃḍa",
+        "node": "mbh:person/martamda"
+      },
+      {
+        "books": [
+          12,
+          13
+        ],
+        "label": "Medhātithi",
+        "node": "mbh:person/medhatithi"
+      },
+      {
+        "books": [
+          1,
+          2,
+          3,
+          13
+        ],
+        "label": "Menakā",
+        "node": "mbh:person/menaka"
+      },
+      {
+        "books": [
+          3,
+          12
+        ],
+        "label": "Mudgala",
+        "node": "mbh:person/mudgala"
+      },
+      {
+        "books": [
+          1,
+          12
+        ],
+        "label": "Muṃjakeśa",
+        "node": "mbh:person/mumjakesha"
+      },
+      {
+        "books": [
+          5,
+          8
+        ],
+        "label": "Mura",
+        "node": "mbh:person/mura"
+      },
+      {
+        "books": [
+          3,
+          12
+        ],
+        "label": "Nābhāga",
+        "node": "mbh:person/nabhaga"
+      },
+      {
+        "books": [
+          2,
+          13
+        ],
+        "label": "Nāciketa",
+        "node": "mbh:person/nachiketa"
+      },
+      {
+        "books": [
+          6,
+          7,
+          9
+        ],
+        "label": "Naṃdaka",
+        "node": "mbh:person/namdaka"
+      },
+      {
+        "books": [
+          12,
+          13
+        ],
+        "label": "Naṃdī",
+        "node": "mbh:person/namdi"
+      },
+      {
+        "books": [
+          1,
+          9
+        ],
+        "label": "Naṃdinī",
+        "node": "mbh:person/namdini"
+      },
+      {
+        "books": [
+          1,
+          2,
+          13
+        ],
+        "label": "Nimi",
+        "node": "mbh:person/nimi"
+      },
+      {
+        "books": [
+          1,
+          2,
+          3,
+          6,
+          7,
+          8,
+          12,
+          13,
+          14
+        ],
+        "decision": "dec-005 (decided)",
+        "label": "Niṣāda",
+        "node": "mbh:person/nishada"
+      },
+      {
+        "books": [
+          6,
+          9,
+          13
+        ],
+        "label": "Oghavatī",
+        "node": "mbh:person/oghavati"
+      },
+      {
+        "books": [
+          3,
+          13
+        ],
+        "label": "Paiśāca",
+        "node": "mbh:person/paishacha"
+      },
+      {
+        "books": [
+          3,
+          5,
+          8
+        ],
+        "label": "Pāṃḍya",
+        "node": "mbh:person/pamdya"
+      },
+      {
+        "books": [
+          3,
+          12
+        ],
+        "label": "Parameṣṭhī",
+        "node": "mbh:person/parameshthi"
+      },
+      {
+        "books": [
+          2,
+          3
+        ],
+        "label": "Parṇāda",
+        "node": "mbh:person/parnada"
+      },
+      {
+        "books": [
+          1,
+          3
+        ],
+        "label": "Parva",
+        "node": "mbh:person/parva"
+      },
+      {
+        "books": [
+          7,
+          10,
+          13
+        ],
+        "label": "Pārvatī",
+        "node": "mbh:person/parvati"
+      },
+      {
+        "books": [
+          1,
+          4,
+          5,
+          7
+        ],
+        "label": "Pauloma",
+        "node": "mbh:person/pauloma"
+      },
+      {
+        "books": [
+          1,
+          2
+        ],
+        "label": "Pauṃḍraka",
+        "node": "mbh:person/paumdraka"
+      },
+      {
+        "books": [
+          6,
+          7
+        ],
+        "label": "Phālguni",
+        "node": "mbh:person/phalguni"
+      },
+      {
+        "books": [
+          1,
+          12,
+          13,
+          14
+        ],
+        "label": "Piśāca",
+        "node": "mbh:person/pishacha"
+      },
+      {
+        "books": [
+          3,
+          14
+        ],
+        "label": "Plakṣa",
+        "node": "mbh:person/plaksha"
+      },
+      {
+        "books": [
+          2,
+          8,
+          9
+        ],
+        "label": "Pracetā",
+        "node": "mbh:person/pracheta"
+      },
+      {
+        "books": [
+          2,
+          12
+        ],
+        "label": "Prasenajit",
+        "node": "mbh:person/prasenajit"
+      },
+      {
+        "books": [
+          1,
+          2,
+          5,
+          7,
+          12,
+          13
+        ],
+        "label": "Pratardana",
+        "node": "mbh:person/pratardana"
+      },
+      {
+        "books": [
+          1,
+          2,
+          6,
+          7,
+          8,
+          10
+        ],
+        "label": "Prativiṃdhya",
+        "node": "mbh:person/prativimdhya-prativindhya"
+      },
+      {
+        "books": [
+          3,
+          12,
+          13,
+          14
+        ],
+        "label": "Pṛthu",
+        "node": "mbh:person/prithu"
+      },
+      {
+        "books": [
+          1,
+          2,
+          12,
+          13
+        ],
+        "label": "Pulaha",
+        "node": "mbh:person/pulaha"
+      },
+      {
+        "books": [
+          3,
+          6,
+          8,
+          12,
+          13
+        ],
+        "label": "Puliṃdā",
+        "node": "mbh:person/pulimda"
+      },
+      {
+        "books": [
+          1,
+          5
+        ],
+        "label": "Pulomā",
+        "node": "mbh:person/puloma"
+      },
+      {
+        "books": [
+          8,
+          12
+        ],
+        "label": "Punarvasū",
+        "node": "mbh:person/punarvasu"
+      },
+      {
+        "books": [
+          2,
+          6
+        ],
+        "label": "Purujit",
+        "node": "mbh:person/purujit"
+      },
+      {
+        "books": [
+          2,
+          15
+        ],
+        "label": "Purukutsa",
+        "node": "mbh:person/purukutsa"
+      },
+      {
+        "books": [
+          2,
+          5,
+          6,
+          7
+        ],
+        "label": "Purumitra",
+        "node": "mbh:person/purumitra"
+      },
+      {
+        "books": [
+          3,
+          5,
+          9
+        ],
+        "label": "Pūtanā",
+        "node": "mbh:person/putana"
+      },
+      {
+        "books": [
+          1,
+          12
+        ],
+        "label": "Raghu",
+        "node": "mbh:person/raghu"
+      },
+      {
+        "books": [
+          1,
+          6,
+          13
+        ],
+        "label": "Rāhu",
+        "node": "mbh:person/rahu"
+      },
+      {
+        "books": [
+          1,
+          3,
+          12,
+          13,
+          14
+        ],
+        "label": "Raṃtideva",
+        "node": "mbh:person/ramtideva"
+      },
+      {
+        "books": [
+          3,
+          5,
+          12,
+          13
+        ],
+        "label": "Rathaṃtara",
+        "node": "mbh:person/rathamtara"
+      },
+      {
+        "books": [
+          3,
+          13
+        ],
+        "label": "Reṇukā",
+        "node": "mbh:person/renuka"
+      },
+      {
+        "books": [
+          1,
+          3,
+          12
+        ],
+        "label": "Ṛśyaśṛṃga",
+        "node": "mbh:person/rishyashrimga"
+      },
+      {
+        "books": [
+          1,
+          2,
+          5,
+          7,
+          8
+        ],
+        "label": "Rocamāna",
+        "node": "mbh:person/rochamana"
+      },
+      {
+        "books": [
+          1,
+          2,
+          3,
+          6,
+          8,
+          9,
+          12,
+          13,
+          16
+        ],
+        "label": "Rohiṇī",
+        "node": "mbh:person/rohini"
+      },
+      {
+        "books": [
+          1,
+          7
+        ],
+        "label": "Rukmāṃgada",
+        "node": "mbh:person/rukmamgada"
+      },
+      {
+        "books": [
+          1,
+          5,
+          12
+        ],
+        "label": "Rukmī",
+        "node": "mbh:person/rukmi"
+      },
+      {
+        "books": [
+          1,
+          7,
+          12,
+          13
+        ],
+        "label": "Ruru",
+        "node": "mbh:person/ruru"
+      },
+      {
+        "books": [
+          1,
+          5,
+          12
+        ],
+        "label": "Sadasya",
+        "node": "mbh:person/sadasya"
+      },
+      {
+        "books": [
+          1,
+          2,
+          3,
+          5,
+          6,
+          8,
+          9,
+          12,
+          13,
+          18
+        ],
+        "label": "Sādhyā",
+        "node": "mbh:person/sadhya"
+      },
+      {
+        "books": [
+          3,
+          12,
+          14
+        ],
+        "label": "Samāna",
+        "node": "mbh:person/samana"
+      },
+      {
+        "books": [
+          1,
+          2,
+          7,
+          15
+        ],
+        "label": "Samīka",
+        "node": "mbh:person/samika"
+      },
+      {
+        "books": [
+          2,
+          5
+        ],
+        "label": "Samudrasena",
+        "node": "mbh:person/samudrasena"
+      },
+      {
+        "books": [
+          2,
+          3,
+          12,
+          13,
+          14
+        ],
+        "label": "Saṃvarta",
+        "node": "mbh:person/samvarta"
+      },
+      {
+        "books": [
+          1,
+          3,
+          9,
+          12,
+          13,
+          18
+        ],
+        "label": "Sanatkumāra",
+        "node": "mbh:person/sanatkumara"
+      },
+      {
+        "books": [
+          1,
+          5
+        ],
+        "label": "Sanatsujāta",
+        "node": "mbh:person/sanatsujata"
+      },
+      {
+        "books": [
+          1,
+          2,
+          3
+        ],
+        "label": "Saramā",
+        "node": "mbh:person/sarama"
+      },
+      {
+        "books": [
+          12,
+          13
+        ],
+        "label": "Sārasvat",
+        "node": "mbh:person/sarasvat"
+      },
+      {
+        "books": [
+          2,
+          6,
+          13
+        ],
+        "label": "Sarayū",
+        "node": "mbh:person/sarayu"
+      },
+      {
+        "books": [
+          1,
+          3,
+          5,
+          6,
+          7,
+          8,
+          9,
+          14
+        ],
+        "label": "Sātvata",
+        "node": "mbh:person/satvata"
+      },
+      {
+        "books": [
+          5,
+          7,
+          18
+        ],
+        "label": "Satyajit",
+        "node": "mbh:person/satyajit"
+      },
+      {
+        "books": [
+          2,
+          5,
+          6,
+          7
+        ],
+        "label": "Satyavrata",
+        "node": "mbh:person/satyavrata"
+      },
+      {
+        "books": [
+          3,
+          5,
+          7
+        ],
+        "label": "Saubha",
+        "node": "mbh:person/saubha"
+      },
+      {
+        "books": [
+          1,
+          3,
+          13,
+          14
+        ],
+        "label": "Saudāsa",
+        "node": "mbh:person/saudasa"
+      },
+      {
+        "books": [
+          2,
+          3,
+          6,
+          7
+        ],
+        "label": "Sauvīra",
+        "node": "mbh:person/sauvira"
+      },
+      {
+        "books": [
+          2,
+          7,
+          8
+        ],
+        "label": "Senābiṃdu",
+        "node": "mbh:person/senabimdu"
+      },
+      {
+        "books": [
+          1,
+          3,
+          6,
+          7,
+          13,
+          16
+        ],
+        "label": "Śaibya",
+        "node": "mbh:person/shaibya"
+      },
+      {
+        "books": [
+          1,
+          2,
+          3,
+          5,
+          6,
+          7,
+          8,
+          9,
+          15
+        ],
+        "label": "Śala",
+        "node": "mbh:person/shala"
+      },
+      {
+        "books": [
+          3,
+          7,
+          12
+        ],
+        "label": "Śalmali",
+        "node": "mbh:person/shalmali"
+      },
+      {
+        "books": [
+          2,
+          3,
+          5,
+          8,
+          9
+        ],
+        "label": "Śālva",
+        "node": "mbh:person/shalva"
+      },
+      {
+        "books": [
+          1,
+          3,
+          5,
+          7,
+          8,
+          9,
+          10,
+          12,
+          13
+        ],
+        "label": "Śaṃbara",
+        "node": "mbh:person/shambara"
+      },
+      {
+        "books": [
+          9,
+          13
+        ],
+        "label": "Śāṃḍilya",
+        "node": "mbh:person/shamdilya"
+      },
+      {
+        "books": [
+          1,
+          3,
+          5,
+          7,
+          8,
+          12,
+          13
+        ],
+        "label": "Śarabha",
+        "node": "mbh:person/sharabha"
+      },
+      {
+        "books": [
+          1,
+          5
+        ],
+        "label": "Śaradvat",
+        "node": "mbh:person/sharadvat-saradwat"
+      },
+      {
+        "books": [
+          12,
+          13
+        ],
+        "label": "Śaśabiṃdu",
+        "node": "mbh:person/shashabimdu"
+      },
+      {
+        "books": [
+          3,
+          7,
+          8,
+          9
+        ],
+        "label": "Śatruṃjaya",
+        "node": "mbh:person/shatrumjaya"
+      },
+      {
+        "books": [
+          1,
+          7,
+          12,
+          13
+        ],
+        "label": "Śibi",
+        "node": "mbh:person/shibi"
+      },
+      {
+        "books": [
+          3,
+          9
+        ],
+        "label": "Śrutarvan",
+        "node": "mbh:person/shrutarvan"
+      },
+      {
+        "books": [
+          7,
+          9
+        ],
+        "label": "Śrutāyudha",
+        "node": "mbh:person/shrutayudha"
+      },
+      {
+        "books": [
+          1,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "label": "Śrutāyuś",
+        "node": "mbh:person/shrutayush"
+      },
+      {
+        "books": [
+          1,
+          2,
+          12,
+          13
+        ],
+        "label": "Śunaka",
+        "node": "mbh:person/shunaka"
+      },
+      {
+        "books": [
+          3,
+          6,
+          7,
+          8,
+          9,
+          11,
+          12,
+          13
+        ],
+        "label": "Skaṃda",
+        "node": "mbh:person/skamda"
+      },
+      {
+        "books": [
+          1,
+          3,
+          7,
+          8,
+          9,
+          10,
+          13,
+          14
+        ],
+        "label": "Sthāṇu",
+        "node": "mbh:person/sthanu"
+      },
+      {
+        "books": [
+          3,
+          6
+        ],
+        "label": "Subāhu",
+        "node": "mbh:person/subahu"
+      },
+      {
+        "books": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          11
+        ],
+        "label": "Sudakṣiṇa",
+        "node": "mbh:person/sudakshina"
+      },
+      {
+        "books": [
+          1,
+          3,
+          12,
+          13
+        ],
+        "label": "Sudeva",
+        "node": "mbh:person/sudeva"
+      },
+      {
+        "books": [
+          2,
+          5,
+          7
+        ],
+        "label": "Sudhanvan",
+        "node": "mbh:person/sudhanvan"
+      },
+      {
+        "books": [
+          1,
+          2,
+          5,
+          11,
+          16
+        ],
+        "label": "Sudharmā",
+        "node": "mbh:person/sudharma"
+      },
+      {
+        "books": [
+          2,
+          7,
+          12
+        ],
+        "label": "Sudharman",
+        "node": "mbh:person/sudharman"
+      },
+      {
+        "books": [
+          3,
+          9
+        ],
+        "label": "Sujātā",
+        "node": "mbh:person/sujata"
+      },
+      {
+        "books": [
+          3,
+          4
+        ],
+        "label": "Sukanyā",
+        "node": "mbh:person/sukanya"
+      },
+      {
+        "books": [
+          2,
+          5,
+          6,
+          7
+        ],
+        "label": "Sumukha",
+        "node": "mbh:person/sumukha"
+      },
+      {
+        "books": [
+          1,
+          3
+        ],
+        "label": "Sunaṃdā",
+        "node": "mbh:person/sunamda"
+      },
+      {
+        "books": [
+          1,
+          5,
+          6
+        ],
+        "label": "Supratīka",
+        "node": "mbh:person/supratika"
+      },
+      {
+        "books": [
+          1,
+          3,
+          5,
+          13
+        ],
+        "label": "Surabhi",
+        "node": "mbh:person/surabhi"
+      },
+      {
+        "books": [
+          2,
+          3,
+          7,
+          9,
+          14
+        ],
+        "label": "Suratha",
+        "node": "mbh:person/suratha"
+      },
+      {
+        "books": [
+          4,
+          5,
+          6,
+          7,
+          9
+        ],
+        "label": "Suśarman",
+        "node": "mbh:person/susharman"
+      },
+      {
+        "books": [
+          5,
+          6
+        ],
+        "label": "Svarbhānu",
+        "node": "mbh:person/svarbhanu"
+      },
+      {
+        "books": [
+          1,
+          2,
+          3,
+          5,
+          7,
+          12,
+          13
+        ],
+        "label": "Svayaṃvara",
+        "node": "mbh:person/svayamvara"
+      },
+      {
+        "books": [
+          12,
+          13,
+          14
+        ],
+        "label": "Tama",
+        "node": "mbh:person/tama"
+      },
+      {
+        "books": [
+          1,
+          8
+        ],
+        "label": "Tapana",
+        "node": "mbh:person/tapana"
+      },
+      {
+        "books": [
+          6,
+          7,
+          8,
+          9,
+          13
+        ],
+        "label": "Tāraka",
+        "node": "mbh:person/taraka"
+      },
+      {
+        "books": [
+          3,
+          5,
+          12,
+          13
+        ],
+        "label": "Tārkṣya",
+        "node": "mbh:person/tarkshya"
+      },
+      {
+        "books": [
+          1,
+          13
+        ],
+        "label": "Tilottamā",
+        "node": "mbh:person/tilottama"
+      },
+      {
+        "books": [
+          9,
+          12
+        ],
+        "label": "Trita",
+        "node": "mbh:person/trita"
+      },
+      {
+        "books": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "label": "Tuṃburu",
+        "node": "mbh:person/tumburu"
+      },
+      {
+        "books": [
+          3,
+          12,
+          14
+        ],
+        "label": "Udāna",
+        "node": "mbh:person/udana"
+      },
+      {
+        "books": [
+          1,
+          5,
+          12,
+          14
+        ],
+        "label": "Ugrasena",
+        "node": "mbh:person/ugrasena"
+      },
+      {
+        "books": [
+          1,
+          2,
+          3,
+          5,
+          8,
+          12,
+          13
+        ],
+        "label": "Uśīnara",
+        "node": "mbh:person/ushinara"
+      },
+      {
+        "books": [
+          1,
+          12,
+          13
+        ],
+        "label": "Utathya",
+        "node": "mbh:person/utathya"
+      },
+      {
+        "books": [
+          2,
+          3,
+          6
+        ],
+        "label": "Vainya",
+        "node": "mbh:person/vainya"
+      },
+      {
+        "books": [
+          1,
+          3,
+          12,
+          13
+        ],
+        "label": "Vālakhilyā",
+        "node": "mbh:person/valakhilya"
+      },
+      {
+        "books": [
+          1,
+          3,
+          5,
+          6,
+          7,
+          13,
+          14
+        ],
+        "label": "Vāmana",
+        "node": "mbh:person/vamana"
+      },
+      {
+        "books": [
+          1,
+          13,
+          18
+        ],
+        "label": "Varcā",
+        "node": "mbh:person/varcha"
+      },
+      {
+        "books": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          12
+        ],
+        "label": "Vasumanā",
+        "node": "mbh:person/vasumana"
+      },
+      {
+        "books": [
+          3,
+          12
+        ],
+        "label": "Vātāpi",
+        "node": "mbh:person/vatapi"
+      },
+      {
+        "books": [
+          1,
+          3,
+          6,
+          12,
+          13
+        ],
+        "label": "Veṇṇā",
+        "node": "mbh:person/venna"
+      },
+      {
+        "books": [
+          6,
+          7
+        ],
+        "label": "Viṃda",
+        "node": "mbh:person/vimda"
+      },
+      {
+        "books": [
+          3,
+          9
+        ],
+        "label": "Vinaśana",
+        "node": "mbh:person/vinashana"
+      },
+      {
+        "books": [
+          6,
+          12
+        ],
+        "label": "Vipracitti",
+        "node": "mbh:person/viprachitti"
+      },
+      {
+        "books": [
+          3,
+          13
+        ],
+        "label": "Vīrasena",
+        "node": "mbh:person/virasena"
+      },
+      {
+        "books": [
+          1,
+          2,
+          3,
+          8
+        ],
+        "label": "Viśvakarman",
+        "node": "mbh:person/vishvakarman-viswakarman"
+      },
+      {
+        "books": [
+          3,
+          6,
+          7,
+          11
+        ],
+        "label": "Viviṃśati",
+        "node": "mbh:person/vivimshati"
+      },
+      {
+        "books": [
+          12,
+          13
+        ],
+        "label": "Vṛṣādarbhi",
+        "node": "mbh:person/vrishadarbhi"
+      },
+      {
+        "books": [
+          6,
+          7,
+          11
+        ],
+        "label": "Vṛṣaka",
+        "node": "mbh:person/vrishaka"
+      },
+      {
+        "books": [
+          5,
+          7,
+          8,
+          9,
+          11
+        ],
+        "label": "Vṛṣasena",
+        "node": "mbh:person/vrishasena"
+      },
+      {
+        "books": [
+          3,
+          12,
+          14
+        ],
+        "label": "Vyāna",
+        "node": "mbh:person/vyana"
+      },
+      {
+        "books": [
+          2,
+          12,
+          14
+        ],
+        "label": "Yājñavalkya",
+        "node": "mbh:person/yajnavalkya"
+      },
+      {
+        "books": [
+          3,
+          4
+        ],
+        "label": "Yakṣī",
+        "node": "mbh:person/yakshi"
+      },
+      {
+        "books": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          11
+        ],
+        "label": "Yudhāmanyu",
+        "node": "mbh:person/yudhamanyu"
+      },
+      {
+        "books": [
+          3,
+          12,
+          13
+        ],
+        "label": "Yuvanāśva",
+        "node": "mbh:person/yuvanashva"
+      },
+      {
+        "books": [
+          1,
+          3
+        ],
+        "label": "Aditī",
+        "node": "ram:person/aditi"
+      },
+      {
+        "books": [
+          1,
+          2
+        ],
+        "label": "Agnivarṇa",
+        "node": "ram:person/agnivarna"
+      },
+      {
+        "books": [
+          1,
+          2
+        ],
+        "label": "Aṃbarīṣa",
+        "node": "ram:person/ambarisha"
+      },
+      {
+        "books": [
+          1,
+          2
+        ],
+        "label": "Anaraṇya",
+        "node": "ram:person/anaranya"
+      },
+      {
+        "books": [
+          1,
+          7
+        ],
+        "label": "Arjuna",
+        "node": "ram:person/arjuna"
+      },
+      {
+        "books": [
+          1,
+          2
+        ],
+        "label": "Asamaṃja",
+        "node": "ram:person/asamamja"
+      },
+      {
+        "books": [
+          1,
+          2
+        ],
+        "label": "Dilīpa",
+        "node": "ram:person/dilipa"
+      },
+      {
+        "books": [
+          1,
+          3,
+          4,
+          7
+        ],
+        "label": "Diti",
+        "node": "ram:person/diti"
+      },
+      {
+        "books": [
+          1,
+          4
+        ],
+        "label": "Dvivida",
+        "node": "ram:person/dvivida"
+      },
+      {
+        "books": [
+          1,
+          3,
+          4,
+          5
+        ],
+        "label": "Gaṃdharva",
+        "node": "ram:person/gamdharva"
+      },
+      {
+        "books": [
+          1,
+          3
+        ],
+        "label": "Gaṃdharvī",
+        "node": "ram:person/gamdharvi"
+      },
+      {
+        "books": [
+          1,
+          5
+        ],
+        "label": "Kapila",
+        "node": "ram:person/kapila"
+      },
+      {
+        "books": [
+          2,
+          3
+        ],
+        "label": "Kinnarī",
+        "node": "ram:person/kinnari"
+      },
+      {
+        "books": [
+          4,
+          6
+        ],
+        "label": "Kumuda",
+        "node": "ram:person/kumuda"
+      },
+      {
+        "books": [
+          2,
+          3,
+          4,
+          7
+        ],
+        "label": "Maharṣi",
+        "node": "ram:person/maharshi"
+      },
+      {
+        "books": [
+          4,
+          6
+        ],
+        "label": "Maiṃda",
+        "node": "ram:person/maimda"
+      },
+      {
+        "books": [
+          1,
+          2
+        ],
+        "label": "Maru",
+        "node": "ram:person/maru"
+      },
+      {
+        "books": [
+          1,
+          2
+        ],
+        "label": "Nahuṣa",
+        "node": "ram:person/nahusha"
+      },
+      {
+        "books": [
+          1,
+          2,
+          3,
+          5
+        ],
+        "label": "Rohiṇī",
+        "node": "ram:person/rohini"
+      },
+      {
+        "books": [
+          1,
+          4
+        ],
+        "label": "Śarabha",
+        "node": "ram:person/sharabha"
+      },
+      {
+        "books": [
+          1,
+          2
+        ],
+        "label": "Śīghraga",
+        "node": "ram:person/shighraga"
+      },
+      {
+        "books": [
+          3,
+          4
+        ],
+        "label": "Vinatā",
+        "node": "ram:person/vinata"
+      },
+      {
+        "books": [
+          1,
+          2
+        ],
+        "label": "Vipra",
+        "node": "ram:person/vipra"
+      },
+      {
+        "books": [
+          3,
+          7
+        ],
+        "label": "Vṛtra",
+        "node": "ram:person/vritra"
+      },
+      {
+        "books": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "label": "Yama",
+        "node": "ram:person/yama"
+      }
+    ],
+    "soft:duplicate-name": [
+      {
+        "kind": "group",
+        "nodes": [
+          "mbh:group/gamdharas",
+          "mbh:group/gamdharas-gandharas"
+        ],
+        "pack": "mbh"
+      },
+      {
+        "kind": "group",
+        "nodes": [
+          "mbh:group/rikshas",
+          "mbh:group/rkshas"
+        ],
+        "pack": "mbh"
+      },
+      {
+        "kind": "object",
+        "nodes": [
+          "mbh:object/anamtavijaya",
+          "mbh:object/anamtavijaya-anantavijaya"
+        ],
+        "pack": "mbh"
+      },
+      {
+        "kind": "object",
+        "nodes": [
+          "mbh:object/amjalika",
+          "mbh:object/anjalika"
+        ],
+        "pack": "mbh"
+      },
+      {
+        "kind": "person",
+        "nodes": [
+          "mbh:person/anuvimda",
+          "mbh:person/anuvimda-anuvinda"
+        ],
+        "pack": "mbh"
+      },
+      {
+        "kind": "person",
+        "nodes": [
+          "mbh:person/avimdhya",
+          "mbh:person/avimdhya-avindhya"
+        ],
+        "pack": "mbh"
+      },
+      {
+        "kind": "person",
+        "nodes": [
+          "mbh:person/amgada",
+          "mbh:person/amgada-angada"
+        ],
+        "pack": "mbh"
+      },
+      {
+        "kind": "person",
+        "nodes": [
+          "mbh:person/animamdavya",
+          "mbh:person/animamdavya-animandavya"
+        ],
+        "pack": "mbh"
+      },
+      {
+        "kind": "person",
+        "nodes": [
+          "mbh:person/madayamti",
+          "mbh:person/madayamti-madayanti"
+        ],
+        "pack": "mbh"
+      },
+      {
+        "kind": "person",
+        "nodes": [
+          "mbh:person/mamdodari",
+          "mbh:person/mandodari"
+        ],
+        "pack": "mbh"
+      },
+      {
+        "kind": "person",
+        "nodes": [
+          "mbh:person/manu",
+          "mbh:person/manu-vaivasvata"
+        ],
+        "pack": "mbh"
+      },
+      {
+        "kind": "person",
+        "nodes": [
+          "mbh:person/prativimdhya",
+          "mbh:person/prativimdhya-prativindhya"
+        ],
+        "pack": "mbh"
+      },
+      {
+        "kind": "person",
+        "nodes": [
+          "mbh:person/vikumthana",
+          "mbh:person/vikumthana-vikunthana"
+        ],
+        "pack": "mbh"
+      },
+      {
+        "kind": "person",
+        "nodes": [
+          "mbh:person/vimda",
+          "mbh:person/vimda-vinda"
+        ],
+        "pack": "mbh"
+      },
+      {
+        "kind": "person",
+        "nodes": [
+          "mbh:person/vishravas",
+          "mbh:person/visravas"
+        ],
+        "pack": "mbh"
+      },
+      {
+        "kind": "place",
+        "nodes": [
+          "mbh:place/ashoka-vanika",
+          "mbh:place/ashokavanika"
+        ],
+        "pack": "mbh"
+      },
+      {
+        "kind": "place",
+        "nodes": [
+          "mbh:place/chitrakuta",
+          "mbh:place/citrakuta"
+        ],
+        "pack": "mbh"
+      },
+      {
+        "kind": "practice",
+        "nodes": [
+          "trika:practice/dharana-001",
+          "trika:practice/dharana-002",
+          "trika:practice/dharana-003",
+          "trika:practice/dharana-004",
+          "trika:practice/dharana-005",
+          "trika:practice/dharana-006",
+          "trika:practice/dharana-007",
+          "trika:practice/dharana-008",
+          "trika:practice/dharana-009",
+          "trika:practice/dharana-010",
+          "trika:practice/dharana-011",
+          "trika:practice/dharana-012",
+          "trika:practice/dharana-013",
+          "trika:practice/dharana-014",
+          "trika:practice/dharana-015",
+          "trika:practice/dharana-016",
+          "trika:practice/dharana-017",
+          "trika:practice/dharana-018",
+          "trika:practice/dharana-019",
+          "trika:practice/dharana-020",
+          "trika:practice/dharana-021",
+          "trika:practice/dharana-022",
+          "trika:practice/dharana-023",
+          "trika:practice/dharana-024",
+          "trika:practice/dharana-025",
+          "trika:practice/dharana-026",
+          "trika:practice/dharana-027",
+          "trika:practice/dharana-028",
+          "trika:practice/dharana-029",
+          "trika:practice/dharana-030",
+          "trika:practice/dharana-031",
+          "trika:practice/dharana-032",
+          "trika:practice/dharana-033",
+          "trika:practice/dharana-034",
+          "trika:practice/dharana-035",
+          "trika:practice/dharana-036",
+          "trika:practice/dharana-037",
+          "trika:practice/dharana-038",
+          "trika:practice/dharana-039",
+          "trika:practice/dharana-040",
+          "trika:practice/dharana-041",
+          "trika:practice/dharana-042",
+          "trika:practice/dharana-043",
+          "trika:practice/dharana-044",
+          "trika:practice/dharana-045",
+          "trika:practice/dharana-046",
+          "trika:practice/dharana-047",
+          "trika:practice/dharana-048",
+          "trika:practice/dharana-049",
+          "trika:practice/dharana-050",
+          "trika:practice/dharana-051",
+          "trika:practice/dharana-052",
+          "trika:practice/dharana-053",
+          "trika:practice/dharana-054",
+          "trika:practice/dharana-055",
+          "trika:practice/dharana-056",
+          "trika:practice/dharana-057",
+          "trika:practice/dharana-058",
+          "trika:practice/dharana-059",
+          "trika:practice/dharana-060",
+          "trika:practice/dharana-061",
+          "trika:practice/dharana-062",
+          "trika:practice/dharana-063",
+          "trika:practice/dharana-064",
+          "trika:practice/dharana-065",
+          "trika:practice/dharana-066",
+          "trika:practice/dharana-067",
+          "trika:practice/dharana-068",
+          "trika:practice/dharana-069",
+          "trika:practice/dharana-070",
+          "trika:practice/dharana-071",
+          "trika:practice/dharana-072",
+          "trika:practice/dharana-073",
+          "trika:practice/dharana-074",
+          "trika:practice/dharana-075",
+          "trika:practice/dharana-076",
+          "trika:practice/dharana-077",
+          "trika:practice/dharana-078",
+          "trika:practice/dharana-079",
+          "trika:practice/dharana-080",
+          "trika:practice/dharana-081",
+          "trika:practice/dharana-082",
+          "trika:practice/dharana-083",
+          "trika:practice/dharana-084",
+          "trika:practice/dharana-085",
+          "trika:practice/dharana-086",
+          "trika:practice/dharana-087",
+          "trika:practice/dharana-088",
+          "trika:practice/dharana-089",
+          "trika:practice/dharana-090",
+          "trika:practice/dharana-091",
+          "trika:practice/dharana-092",
+          "trika:practice/dharana-093",
+          "trika:practice/dharana-094",
+          "trika:practice/dharana-095",
+          "trika:practice/dharana-096",
+          "trika:practice/dharana-097",
+          "trika:practice/dharana-098",
+          "trika:practice/dharana-099",
+          "trika:practice/dharana-100",
+          "trika:practice/dharana-101",
+          "trika:practice/dharana-102",
+          "trika:practice/dharana-103",
+          "trika:practice/dharana-104",
+          "trika:practice/dharana-105",
+          "trika:practice/dharana-106",
+          "trika:practice/dharana-107",
+          "trika:practice/dharana-108",
+          "trika:practice/dharana-109",
+          "trika:practice/dharana-110",
+          "trika:practice/dharana-111",
+          "trika:practice/dharana-112"
+        ],
+        "pack": "trika"
+      },
+      {
+        "kind": "meter",
+        "nodes": [
+          "veda:meter/3-av-6-p-ashti",
+          "veda:meter/3-av-7-p-ashti"
+        ],
+        "pack": "veda"
+      },
+      {
+        "kind": "meter",
+        "nodes": [
+          "veda:meter/3-av-5-p-jagati",
+          "veda:meter/3-av-6-p-jagati"
+        ],
+        "pack": "veda"
+      },
+      {
+        "kind": "meter",
+        "nodes": [
+          "veda:meter/3-av-6-p-virad-ashti",
+          "veda:meter/3-av-7-p-viradashti"
+        ],
+        "pack": "veda"
+      },
+      {
+        "kind": "meter",
+        "nodes": [
+          "veda:meter/3-av-5-p-shakvari",
+          "veda:meter/3-av-7-p-shakvari"
+        ],
+        "pack": "veda"
+      },
+      {
+        "kind": "meter",
+        "nodes": [
+          "veda:meter/5-p-anushtubgarbha-paratijagati",
+          "veda:meter/6-p-anushtubgarbha-paratijagati"
+        ],
+        "pack": "veda"
+      },
+      {
+        "kind": "meter",
+        "nodes": [
+          "veda:meter/4p-atijagati",
+          "veda:meter/5-p-atijagati"
+        ],
+        "pack": "veda"
+      },
+      {
+        "kind": "meter",
+        "nodes": [
+          "veda:meter/4-p-atishakvari",
+          "veda:meter/5-p-atishakvari"
+        ],
+        "pack": "veda"
+      },
+      {
+        "kind": "meter",
+        "nodes": [
+          "veda:meter/1-p-gayatri",
+          "veda:meter/3-p-gayatri"
+        ],
+        "pack": "veda"
+      },
+      {
+        "kind": "meter",
+        "nodes": [
+          "veda:meter/4-p-jagati",
+          "veda:meter/5-p-jagati",
+          "veda:meter/6-p-jagati"
+        ],
+        "pack": "veda"
+      },
+      {
+        "kind": "meter",
+        "nodes": [
+          "veda:meter/3-p-pathyapankti",
+          "veda:meter/5-p-pathyapankti"
+        ],
+        "pack": "veda"
+      },
+      {
+        "kind": "meter",
+        "nodes": [
+          "veda:meter/2-p-samni-brihati",
+          "veda:meter/3-p-samni-brihati"
+        ],
+        "pack": "veda"
+      },
+      {
+        "kind": "meter",
+        "nodes": [
+          "veda:meter/2-p-samni-trishtubh",
+          "veda:meter/3-p-samni-trishtubh"
+        ],
+        "pack": "veda"
+      },
+      {
+        "kind": "meter",
+        "nodes": [
+          "veda:meter/3-p-viraj",
+          "veda:meter/4-p-viraj"
+        ],
+        "pack": "veda"
+      },
+      {
+        "kind": "meter",
+        "nodes": [
+          "veda:meter/1-p-virad-gayatri",
+          "veda:meter/3-p-virad-gayatri",
+          "veda:meter/4p-viradgayatri"
+        ],
+        "pack": "veda"
+      },
+      {
+        "kind": "meter",
+        "nodes": [
+          "veda:meter/2-p-viran-nama-gayatri",
+          "veda:meter/3-p-virannama-gayatri"
+        ],
+        "pack": "veda"
+      },
+      {
+        "kind": "meter",
+        "nodes": [
+          "veda:meter/2-p-archi-brihati",
+          "veda:meter/3-p-archi-brihati"
+        ],
+        "pack": "veda"
+      },
+      {
+        "kind": "meter",
+        "nodes": [
+          "veda:meter/2-p-archi-pankti",
+          "veda:meter/3-p-archi-pankti"
+        ],
+        "pack": "veda"
+      },
+      {
+        "kind": "meter",
+        "nodes": [
+          "veda:meter/4-p-shakvari",
+          "veda:meter/5-p-shakvari",
+          "veda:meter/7-p-shakvari"
+        ],
+        "pack": "veda"
+      },
+      {
+        "kind": "meter",
+        "nodes": [
+          "veda:meter/asuri-brihati",
+          "veda:meter/asuri-brihati-4"
+        ],
+        "pack": "veda"
+      }
+    ],
+    "soft:epithet-unscoped": [
+      {
+        "alias": "Kauravāḥ",
+        "node": "mbh:group/kauravas",
+        "why": "lineage/country/mother epithet resolved without scope"
+      },
+      {
+        "alias": "Gāṅgeya",
+        "node": "mbh:person/bhishma",
+        "why": "lineage/country/mother epithet resolved without scope"
+      },
+      {
+        "alias": "Pāñcālī",
+        "node": "mbh:person/draupadi",
+        "why": "lineage/country/mother epithet resolved without scope"
+      },
+      {
+        "alias": "Pāñcālarāja",
+        "node": "mbh:person/drupada",
+        "why": "lineage/country/mother epithet resolved without scope"
+      },
+      {
+        "alias": "Gāndhārarājaputrī",
+        "node": "mbh:person/gandhari",
+        "why": "lineage/country/mother epithet resolved without scope"
+      },
+      {
+        "alias": "Saumitri",
+        "node": "mbh:person/lakshmana",
+        "why": "lineage/country/mother epithet resolved without scope"
+      },
+      {
+        "alias": "Mādravatī",
+        "node": "mbh:person/madri",
+        "why": "lineage/country/mother epithet resolved without scope"
+      },
+      {
+        "alias": "Jāmadagnya",
+        "node": "mbh:person/parashurama",
+        "why": "lineage/country/mother epithet resolved without scope"
+      },
+      {
+        "alias": "Gāndhārarāja",
+        "node": "mbh:person/shakuni",
+        "why": "lineage/country/mother epithet resolved without scope"
+      },
+      {
+        "alias": "Mādrādhipa",
+        "node": "mbh:person/shalya",
+        "why": "lineage/country/mother epithet resolved without scope"
+      },
+      {
+        "alias": "Vaidehī",
+        "decision": "dec-003 (decided)",
+        "node": "mbh:person/sita",
+        "why": "lineage/country/mother epithet resolved without scope"
+      },
+      {
+        "alias": "Jānakī",
+        "node": "mbh:person/sita",
+        "why": "lineage/country/mother epithet resolved without scope"
+      },
+      {
+        "alias": "Maithilī",
+        "node": "mbh:person/sita",
+        "why": "lineage/country/mother epithet resolved without scope"
+      },
+      {
+        "alias": "Kaikeyīsuta",
+        "node": "ram:person/bharata",
+        "why": "lineage/country/mother epithet resolved without scope"
+      },
+      {
+        "alias": "Kaikeyīputra",
+        "node": "ram:person/bharata",
+        "why": "lineage/country/mother epithet resolved without scope"
+      },
+      {
+        "alias": "Jāmadagnya",
+        "node": "ram:person/parashurama",
+        "why": "lineage/country/mother epithet resolved without scope"
+      },
+      {
+        "alias": "Vaidehī",
+        "node": "ram:person/sita",
+        "why": "lineage/country/mother epithet resolved without scope"
+      },
+      {
+        "alias": "Jānakī",
+        "node": "ram:person/sita",
+        "why": "lineage/country/mother epithet resolved without scope"
+      },
+      {
+        "alias": "Maithilī",
+        "node": "ram:person/sita",
+        "why": "lineage/country/mother epithet resolved without scope"
+      }
+    ],
+    "soft:event-anchor": [
+      {
+        "anchored": "mbh:5.187.39",
+        "node": "mbh:event/amba-becomes-river",
+        "why": [
+          "anchored at the verse that foretells it and no occurrence edge to move it"
+        ]
+      },
+      {
+        "anchored": "mbh:10.16.19",
+        "node": "mbh:event/ashvatthaman-departs-to-the-forest",
+        "why": [
+          "anchored at the verse that foretells it and no occurrence edge to move it"
+        ]
+      },
+      {
+        "anchored": "mbh:1.104.10",
+        "node": "mbh:event/birth-of-karna",
+        "why": [
+          "anchored at the verse that foretells it and no occurrence edge to move it"
+        ]
+      },
+      {
+        "anchored": "mbh:1.90.61",
+        "node": "mbh:event/birth-of-kauravas",
+        "why": [
+          "anchored at the verse that foretells it and no occurrence edge to move it"
+        ]
+      },
+      {
+        "anchored": "mbh:3.259.7",
+        "node": "mbh:event/birth-of-ravana-and-siblings",
+        "why": [
+          "anchored at the verse that foretells it and no occurrence edge to move it"
+        ]
+      },
+      {
+        "anchored": "mbh:1.91.7",
+        "node": "mbh:event/birth-of-shamtanu",
+        "why": [
+          "anchored at the verse that foretells it and no occurrence edge to move it"
+        ]
+      },
+      {
+        "anchored": "mbh:1.57.81",
+        "node": "mbh:event/birth-of-vidura",
+        "why": [
+          "anchored at the verse that foretells it and no occurrence edge to move it"
+        ]
+      },
+      {
+        "anchored": "mbh:11.25.41",
+        "node": "mbh:event/death-of-krishna",
+        "why": [
+          "anchored at the verse that foretells it and no occurrence edge to move it"
+        ]
+      },
+      {
+        "anchored": "mbh:11.25.40",
+        "node": "mbh:event/destruction-of-the-yadavas",
+        "why": [
+          "anchored at the verse that foretells it and no occurrence edge to move it"
+        ]
+      },
+      {
+        "anchored": "mbh:3.261.27",
+        "node": "mbh:event/rama-exile",
+        "why": [
+          "anchored at the verse that foretells it and no occurrence edge to move it"
+        ]
+      },
+      {
+        "anchored": "mbh:3.275.42",
+        "node": "mbh:event/revival-of-vanaras",
+        "why": [
+          "anchored at the verse that foretells it and no occurrence edge to move it"
+        ]
+      },
+      {
+        "anchored": "mbh:3.267.33",
+        "node": "mbh:event/samudra-appears-to-rama",
+        "why": [
+          "anchored at the verse that foretells it and no occurrence edge to move it"
+        ]
+      },
+      {
+        "anchored": "vr:1.1.33",
+        "node": "ram:event/bharata-visits-rama",
+        "why": [
+          "anchored in a summary span and no occurrence edge to move it"
+        ]
+      },
+      {
+        "anchored": "vr:1.2.23",
+        "node": "ram:event/brahma-visits-valmiki",
+        "why": [
+          "anchored in a summary span and no occurrence edge to move it"
+        ]
+      },
+      {
+        "anchored": "vr:1.1.77",
+        "node": "ram:event/burning-of-lanka",
+        "why": [
+          "anchored in a summary span and no occurrence edge to move it"
+        ]
+      },
+      {
+        "anchored": "vr:1.1.75",
+        "node": "ram:event/capture-of-hanumat",
+        "why": [
+          "anchored in a summary span and no occurrence edge to move it"
+        ]
+      },
+      {
+        "anchored": "vr:1.2.30",
+        "node": "ram:event/composition-of-ramayana",
+        "why": [
+          "anchored in a summary span and no occurrence edge to move it"
+        ]
+      },
+      {
+        "anchored": "vr:1.1.43",
+        "node": "ram:event/dandaka-rishis-appeal",
+        "why": [
+          "anchored in a summary span and no occurrence edge to move it"
+        ]
+      },
+      {
+        "anchored": "vr:1.3.35",
+        "node": "ram:event/death-of-indrajit",
+        "why": [
+          "anchored in a summary span and no occurrence edge to move it"
+        ]
+      },
+      {
+        "anchored": "vr:1.3.21",
+        "node": "ram:event/death-of-jatayus",
+        "why": [
+          "anchored in a summary span and no occurrence edge to move it"
+        ]
+      },
+      {
+        "anchored": "vr:1.3.35",
+        "node": "ram:event/death-of-kumbhakarna",
+        "why": [
+          "anchored in a summary span and no occurrence edge to move it"
+        ]
+      },
+      {
+        "anchored": "vr:1.3.21",
+        "node": "ram:event/death-of-maricha",
+        "why": [
+          "anchored in a summary span and no occurrence edge to move it"
+        ]
+      },
+      {
+        "anchored": "vr:6.111.2",
+        "node": "ram:event/death-of-ravana",
+        "why": [
+          "anchored at the verse that foretells it and no occurrence edge to move it"
+        ]
+      },
+      {
+        "anchored": "vr:1.48.29",
+        "node": "ram:event/indra-emasculation",
+        "why": [
+          "anchored at the verse that foretells it and no occurrence edge to move it"
+        ]
+      },
+      {
+        "anchored": "vr:1.1.46",
+        "node": "ram:event/janasthana-battle",
+        "why": [
+          "anchored in a summary span and no occurrence edge to move it"
+        ]
+      },
+      {
+        "anchored": "vr:1.1.21",
+        "node": "ram:event/kaikeyi-claims-boons",
+        "why": [
+          "anchored in a summary span and no occurrence edge to move it"
+        ]
+      },
+      {
+        "anchored": "vr:1.2.3",
+        "node": "ram:event/killing-of-krauncha",
+        "why": [
+          "anchored in a summary span and no occurrence edge to move it"
+        ]
+      },
+      {
+        "anchored": "vr:1.4.6",
+        "node": "ram:event/kusha-lava-learn-ramayana",
+        "why": [
+          "anchored in a summary span and no occurrence edge to move it"
+        ]
+      },
+      {
+        "anchored": "vr:1.4.23",
+        "node": "ram:event/kusha-lava-recital",
+        "why": [
+          "anchored in a summary span and no occurrence edge to move it"
+        ]
+      },
+      {
+        "anchored": "vr:1.1.1",
+        "node": "ram:event/narada-valmiki-dialogue",
+        "why": [
+          "anchored in a summary span and no occurrence edge to move it"
+        ]
+      },
+      {
+        "anchored": "vr:1.3.12",
+        "node": "ram:event/rama-parashurama-dispute",
+        "why": [
+          "anchored in a summary span and no occurrence edge to move it"
+        ]
+      },
+      {
+        "anchored": "vr:1.1.89",
+        "node": "ram:event/rama-regains-kingdom",
+        "why": [
+          "anchored in a summary span and no occurrence edge to move it"
+        ]
+      },
+      {
+        "anchored": "vr:7.10.26",
+        "node": "ram:event/ravana-heads-restored",
+        "why": [
+          "anchored at the verse that foretells it and no occurrence edge to move it"
+        ]
+      },
+      {
+        "anchored": "vr:1.1.80",
+        "node": "ram:event/setu-construction",
+        "why": [
+          "anchored in a summary span and no occurrence edge to move it"
+        ]
+      },
+      {
+        "anchored": "vr:1.3.37",
+        "node": "ram:event/sita-abandonment",
+        "why": [
+          "anchored in a summary span and no occurrence edge to move it"
+        ]
+      },
+      {
+        "anchored": "vr:1.1.82",
+        "node": "ram:event/sita-fire-ordeal",
+        "why": [
+          "anchored in a summary span and no occurrence edge to move it"
+        ]
+      },
+      {
+        "anchored": "vr:1.1.70",
+        "node": "ram:event/sugriva-coronation",
+        "why": [
+          "anchored in a summary span and no occurrence edge to move it"
+        ]
+      },
+      {
+        "anchored": "vr:1.3.31",
+        "node": "ram:event/trijata-dream",
+        "why": [
+          "anchored in a summary span and no occurrence edge to move it"
+        ]
+      },
+      {
+        "anchored": "vr:1.1.85",
+        "node": "ram:event/vibhishana-coronation",
+        "why": [
+          "anchored in a summary span and no occurrence edge to move it"
+        ]
+      }
+    ],
+    "soft:hub-mixed-kinds": [
+      {
+        "hub": "canon:concept/purusha",
+        "kinds": {
+          "concept": 6,
+          "person": 1
+        }
+      },
+      {
+        "hub": "canon:person/shiva",
+        "kinds": {
+          "concept": 2,
+          "person": 5
+        }
+      },
+      {
+        "hub": "canon:place/ganga",
+        "kinds": {
+          "person": 1,
+          "place": 2
+        }
+      }
+    ],
+    "soft:kind-not-person": [
+      {
+        "decision": "dec-004 (decided)",
+        "label": "Arghya",
+        "node": "mbh:person/arghya",
+        "suggest": "concept",
+        "why": "the guest-offering of water, a ritual act"
+      },
+      {
+        "decision": "dec-006 (decided)",
+        "label": "Kāṃboja",
+        "node": "mbh:person/kamboja",
+        "suggest": "group",
+        "why": "a people"
+      },
+      {
+        "decision": "dec-005 (decided)",
+        "label": "Niṣāda",
+        "node": "mbh:person/nishada",
+        "suggest": "group",
+        "why": "a people"
+      }
+    ]
+  },
+  "summary": {
+    "hard:upaparvan-label-leak": 4,
+    "soft:anusvara-label": 195,
+    "soft:by-name-multi-book": 283,
+    "soft:duplicate-name": 37,
+    "soft:epithet-unscoped": 19,
+    "soft:event-anchor": 39,
+    "soft:hub-mixed-kinds": 3,
+    "soft:kind-not-person": 3
+  }
+}

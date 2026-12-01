@@ -214,6 +214,18 @@ def stage_ganguli(con) -> dict:
             g = (r.get("Ganguli") or "").strip() or (r.get("Chapter") or "").strip()
             if g.isdigit():
                 upa.setdefault((b, int(g)), cur.get(b, ""))
+    # An upaparvan belongs to one parvan. A name that already labels sections of the previous book has been carried
+    # across the book boundary (the whole Karṇaparvan read "Narayana Astra Moksha", Drona's last upaparvan): drop it
+    # rather than mislabel; `visvarupa conflicts` reports the gap (hard:upaparvan-label-leak) until a canonical
+    # upaparvan table (Parvasaṃgraha, 1.2) keyed to CE chapter ranges replaces this sheet-derived carry-forward.
+    names_in: dict[int, set] = defaultdict(set)
+    for (b, _g), nm in upa.items():
+        if nm:
+            names_in[b].add(nm)
+    for key in list(upa):
+        b, nm = key[0], upa[key]
+        if nm and nm in names_in.get(b - 1, set()):
+            upa[key] = ""
     for (book, name), f in sorted(by_file.items(), key=lambda kv: (kv[0][0], kv[1]["lead"], kv[1]["ref"])):
         text = _strip_html(on_disk[name].read_text(encoding="utf-8", errors="replace"))
         text = re.sub(r"^(THE MAHABHARATA\s*)?([A-Z ]+PARVA\s*)?SECTION [IVXLCDM]+\s*", "", text)

@@ -190,6 +190,7 @@ class Matcher:
     def __init__(self, ents: list[dict]):
         self.forms: dict[str, list[tuple[str, str, float, bool]]] = defaultdict(list)  # surface → (id,tag,w,amb)
         self.stems: dict[str, set[str]] = defaultdict(set)
+        self.surface_names: dict[str, set[tuple[str, str]]] = defaultdict(set)  # surface → {(id, name)}
         self.label = {e["id"]: e["label"] for e in ents}
         for e in ents:
             if e["kind"] in ("concept",):
@@ -203,9 +204,17 @@ class Matcher:
                     if len(surf) < 3:
                         continue
                     self.forms[surf].append((e["id"], tag, w, amb or common, common))
+                    self.surface_names[surf].add((e["id"], name))
                 st = tok_norm(name.replace(" ", ""))
                 if len(st) >= 6 and not common:
                     self.stems[st[:-1] if st[-1] in "aāiīu" else st].add(e["id"])
+        # curated alias scopes (audit/decisions.jsonl, type alias-scope): an epithet that names a lineage or a
+        # country (Vaidehī, "the Videha princess") resolves to one figure only inside the decided ranges
+        from ..interpret import active
+        from ..translit import iast_key as _ik
+        self.scopes: dict[tuple[str, str], list] = {}
+        for d in active("alias-scope"):
+            self.scopes[(d["node"], _ik(d["alias"]))] = d["ranges"]
 
     def match_tokens(self, text: str) -> list[dict]:
         out = []
@@ -240,6 +249,26 @@ class Matcher:
                                     "method": "compound-initial", "w": {}})
                         break
         return out
+
+    def apply_scopes(self, ms: list[dict], locus: str) -> list[dict]:
+        """Outside its decided ranges, a scoped epithet is left unresolved (status `ambiguous`, method
+        `alias-scope`) instead of being credited to the figure it names inside them."""
+        if not self.scopes:
+            return ms
+        from ..ids import parse_locus
+        from ..translit import iast_key as _ik
+        k = parse_locus(locus).sort_key
+        for x in ms:
+            if x["status"] not in ("resolved", "prior") or not x["ids"]:
+                continue
+            eid = x["ids"][0]
+            names = {n for i, n in self.surface_names.get(x["surface"], ()) if i == eid}
+            ranges = [self.scopes[(eid, _ik(n))] for n in names if (eid, _ik(n)) in self.scopes]
+            if names and len(ranges) == len(names):  # reached only through scoped epithets
+                inside = any(parse_locus(a).sort_key <= k <= parse_locus(b).sort_key for rs in ranges for a, b in rs)
+                if not inside:
+                    x["status"], x["method"] = "ambiguous", "alias-scope"
+        return ms
 
 
 def english_index(ents: list[dict]) -> dict[str, set[str]]:
@@ -290,7 +319,7 @@ def run_tag(which: list[str]) -> dict:
         river, goddess = f"{cfg['pack']}:place/sarasvati", f"{cfg['pack']}:person/sarasvati-devi"
         has_goddess = any(e["id"] == goddess for e in ents)
         for b, c, v, loc, text, *_ in verses:
-            ms = m.match_tokens(text or "")
+            ms = m.apply_scopes(m.match_tokens(text or ""), loc)
             ad = addressee_at.get(loc)
             low_ctx = tok_norm(text or "")
             for x in ms:

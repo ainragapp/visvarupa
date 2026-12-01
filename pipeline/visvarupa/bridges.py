@@ -18,10 +18,12 @@ from pathlib import Path
 from .contract import load_pack
 from .gates import SpineIndex, merge_ontology
 from .ids import IdError, is_entity, is_locus, parse_locus
-from .translit import match_key, readable_fold, slugify
+from .interpret import hub_excluded
+from .translit import has_iast_marks, iast_key, match_key, readable_fold, slugify
 from .util import read_json, read_jsonl, repo_root, write_json
 
 HUB_PREDICATES = {"INSTANCE_OF", "SAME_AS", "AUTHOR_OF"}
+KIN_PREDICATES = {"FATHER_OF", "MOTHER_OF", "SIBLING_OF", "SPOUSE_OF", "DIVINE_FATHER_OF", "FOSTER_PARENT_OF"}
 TEXT_PREDICATES = {"PARALLEL", "QUOTES", "CITES", "CONTAINS_TEXT", "RETELLS", "COMMENTS_ON", "DERIVED_FROM",
                    "RELATED_TO", "RESONATES_WITH"}
 RESONANCE_PACKS = ("bhagavad-gita", "upanishads", "yoga-sutras", "ashtavakra-gita", "devi-mahatmya")
@@ -79,7 +81,8 @@ HUBS: list[tuple] = [
     ("place", "hastinapura", "Hastināpura", ["hastināpura", "hāstinapura"], ["place"]),
     ("place", "lanka", "Laṅkā", ["laṅkā"], ["place"]),
     ("place", "dandakaranya", "Daṇḍakāraṇya", ["daṇḍaka", "daṇḍakāraṇya"], ["place"]),
-    ("place", "kashi", "Kāśī", ["kāśī", "vārāṇasī"], ["place"]),
+    # "kāśi": the compound-stem spelling the Rāmāyaṇa label carries (kāśi-kosalāḥ, vr:2.10.37) – same city
+    ("place", "kashi", "Kāśī", ["kāśī", "kāśi", "vārāṇasī"], ["place"]),
     ("place", "kailasa", "Kailāsa", ["kailāsa"], ["place"]),
 ]
 # surface forms the new-text hub lexicon must not tag: a curated key's inflection that is, in running text, a
@@ -230,18 +233,23 @@ def _packs() -> dict[str, dict]:
             continue
         merge_ontology(pk)
         names = defaultdict(set)
+        iast_names = defaultdict(set)  # IAST spellings: compared with vowel length kept (translit.iast_key)
         for _, _, n in pk.nodes:
             for x in (n.label, n.en, n.sa):
                 if x:
                     names[n.id].add(x)
+            if n.label:
+                iast_names[n.id].add(n.label)
         if pk.aliases:
             for ae in pk.aliases.entities:
                 for a in ae.aliases:
                     if not a.ambiguous:
                         names[ae.id].add(a.a)
+                        iast_names[ae.id].add(a.a)
         out[pk.manifest.id] = {"slug": pk.manifest.slug, "nodes": {n.id: n for _, _, n in pk.nodes},
                                "spine": SpineIndex(pk), "corpora": {c.id for c in pk.manifest.corpora},
-                               "names": names, "edges": [e for _, _, e in pk.edges], "texted": _texted_loci(mp.parent),
+                               "names": names, "iast_names": iast_names,
+                               "edges": [e for _, _, e in pk.edges], "texted": _texted_loci(mp.parent),
                                "edge_loci": _edge_loci(e for _, _, e in pk.edges)}
     return out
 
@@ -287,7 +295,13 @@ def build_bridges() -> dict:
     stats: Counter = Counter()
 
     # ---- hub membership (curated) -------------------------------------------------------------------
-    def members_for(keys: set[str], kinds: list[str], hub_kind: str, hid: str) -> list[tuple[str, str]]:
+    def members_for(raw_keys: list[str], kinds: list[str], hub_kind: str, hid: str) -> list[tuple[str, str]]:
+        """A curated key written WITH diacritics ("vāsudeva") states vowel length and place, so it matches only
+        the same IAST spelling of a node's label or unambiguous alias (translit.iast_key). A key written in plain
+        ASCII ("sri krishna") is a readable spelling and may match any name through the folded hub_key. Folding a
+        diacritic key would let Vāsudeva (Kṛṣṇa) claim Vasudeva (his father): the fold may propose, never decide."""
+        exact = {iast_key(k) for k in raw_keys if has_iast_marks(k)}
+        folded = {hub_key(k) for k in raw_keys if not has_iast_marks(k)}
         res = []
         for pid, P in packs.items():
             for nid, n in P["nodes"].items():
@@ -297,15 +311,25 @@ def build_bridges() -> dict:
                 # e.g. a Vedic concept merely glossed "śiva" (auspicious)
                 if n.kind != hub_kind and pid not in CROSS_KIND_PACKS.get(hid, set()):
                     continue
+                if hub_excluded(hid, nid):  # researched: never this hub (audit/decisions.jsonl)
+                    continue
                 names = P["names"].get(nid, ())
                 variants = {x for x in names} | {_TATTVA.sub("", x) for x in names}  # "Śakti Tattva (2)" → Śakti
-                if any(hub_key(x) in keys for x in variants if x):
+                iast = P["iast_names"].get(nid, set())
+                iast_variants = iast | {_TATTVA.sub("", x) for x in iast}
+                if any(iast_key(x) in exact for x in iast_variants if x) or \
+                        any(hub_key(x) in folded for x in variants if x):
                     res.append((pid, nid))
+                elif exact and any(hub_key(x) in {hub_key(k) for k in raw_keys} for x in variants if x):
+                    # same name once vowel length is folded away: a candidate for a curator, never a member
+                    fold_only.append({"hub": hid, "node": nid, "label": n.label})
         return res
+
+    fold_only: list[dict] = []
 
     for kind, slug, label, keys, mkinds in HUBS:
         hid = f"canon:{kind}/{slug}"
-        mem = members_for({hub_key(k) for k in keys}, mkinds, kind, hid)
+        mem = members_for(keys, mkinds, kind, hid)
         hubs[hid] = {"id": hid, "kind": kind, "label": label, "keys": keys, "origin": "curated",
                      "packs": sorted({p for p, _ in mem})}
         for pid, nid in mem:
@@ -547,6 +571,7 @@ def build_bridges() -> dict:
             "upanishad_candidates": dict(cstats), "parallels": dict(pstats), "doctrinal_refused": refused,
             "resonances_refused": res_refused,
             "hub_status": dict(Counter(lk.get("status", "-") for lk in links if lk["kind"] == "hub")),
+            "hub_fold_only_candidates": fold_only,
             "hub_packs": {h["id"]: h["packs"] for h in hubs_out if h["origin"] == "curated"}}
 
 
@@ -728,6 +753,17 @@ def validate_bridges(root: Path | None = None) -> tuple[list[dict], dict]:
                                           if lk["s"] == h for _ in [0]})
         if n == 0:
             err("hub-unused", f"{h} has no members", "warn")
+    # a hub says "these nodes are one figure": two members joined by kinship inside a pack contradict it
+    hub_nodes: dict[str, set] = defaultdict(set)
+    for lk in links:
+        if lk.get("kind") == "hub" and lk.get("p") in HUB_PREDICATES:
+            hub_nodes[lk["t"]].add(lk["s"])
+    kin = {(e.s, e.t): e.p for P in packs.values() for e in P["edges"] if e.p in KIN_PREDICATES}
+    for h, mem in sorted(hub_nodes.items()):
+        for a in sorted(mem):
+            for b in sorted(mem):
+                if (a, b) in kin:
+                    err("hub-kin", f"{h}: members {a} {kin[(a, b)]} {b} – a figure cannot be its own kin")
     stats = {"hubs": len(hub_ids), "links": len(links),
              "hubs_2plus_packs": sum(1 for h in hub_ids if len(members.get(h, set())) >= 2),
              "by_predicate": dict(Counter(lk["p"] for lk in links)),

@@ -87,6 +87,44 @@ def sa_norm(s: str) -> str:
     return s.replace("ṃ", "m")
 
 
+# --- Sanskrit-aware identity keys ---------------------------------------------------------------------
+# `match_key` / `hub_key` / `sk` fold vowel length, sibilants and nasals away: good for PROPOSING that two
+# spellings may be one name (Bhīṣma / Bhishma), never for DECIDING it. Vāsudeva (Kṛṣṇa, "son of Vasudeva")
+# and Vasudeva (his father) share every folded key; only the long ā tells them apart.
+_ANUSVARA_HOMORGANIC = [
+    (re.compile(r"ṃ(?=[kg])"), "ṅ"),
+    (re.compile(r"ṃ(?=[cj])"), "ñ"),
+    (re.compile(r"ṃ(?=[ṭḍ])"), "ṇ"),
+    (re.compile(r"ṃ(?=[td])"), "n"),
+    (re.compile(r"ṃ(?=[pb])"), "m"),
+]
+_IAST_MARKS = set("āīūṛṝḷḹṃḥṅñṭḍṇśṣĀĪŪṚṜḶḸṂḤṄÑṬḌṆŚṢ")
+_IAST_LETTERS = re.compile(r"[^a-zāīūṛṝḷḹṃḥṅñṭḍṇśṣ]")
+
+
+def normalize_anusvara(s: str) -> str:
+    """Anusvāra before a stop → the homorganic nasal, as an IAST label is written (Aṃgada → Aṅgada,
+    Skaṃda → Skanda, Kaṃpana → Kampana). Before a nasal, semivowel, sibilant or h the anusvāra stays
+    (Saṃnyāsa, Saṃsāra, Siṃha). Case is kept; quotes keep the verbatim token."""
+    s = nfc(s).replace("ṁ", "ṃ").replace("Ṁ", "Ṃ")
+    for rx, rep in _ANUSVARA_HOMORGANIC:
+        s = rx.sub(rep, s)
+    return s
+
+
+def has_iast_marks(s: str) -> bool:
+    """True if the string carries any IAST diacritic, i.e. it states vowel length / place explicitly."""
+    return any(ch in _IAST_MARKS for ch in nfc(s))
+
+
+def iast_key(s: str) -> str:
+    """Exact identity key: lower-case IAST with vowel length, retroflexes, sibilants and nasals KEPT; only case,
+    spaces, punctuation and the anusvāra/homorganic-nasal spelling are neutralised.
+    iast_key('Vāsudeva') != iast_key('Vasudeva');  iast_key('Aṃgada') == iast_key('Aṅgada')."""
+    s = normalize_anusvara(nfc(s)).lower()
+    return _IAST_LETTERS.sub("", s)
+
+
 def english_variants(iast: str) -> set[str]:
     """Plausible 19th-c. Indian-English spellings of an IAST name (Ganguli/Dutt style)."""
     base = nfc(iast)

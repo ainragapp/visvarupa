@@ -11094,21 +11094,6 @@
       "p": "SAME_AS",
       "prov": [
         {
-          "locus": "mbh:1.57.83"
-        }
-      ],
-      "s": "mbh:person/vasudeva",
-      "status": "approved",
-      "t": "canon:person/krishna",
-      "why": "Vasudeva (mbh) ↔ shared person Kṛṣṇa (curated hub: maintainer-reviewed identity)"
-    },
-    {
-      "basis": "derived",
-      "kind": "hub",
-      "method": "label-key",
-      "p": "SAME_AS",
-      "prov": [
-        {
           "locus": "mbh:1.117.22"
         }
       ],

@@ -32,6 +32,7 @@ from itertools import combinations
 from pathlib import Path
 
 from .ids import parse_locus
+from .interpret import canonical_label, curated_kind, split_target
 from .itihasa.stage import connect
 from .itihasa.tag import EPICS, STOPWORDS, Matcher, inflect, tok_norm
 from .itihasa.topology import _verbatim_token
@@ -357,7 +358,9 @@ def expand_epic(epic: str) -> dict:
         is_group = pl >= 2 and pl / (pl + sg) >= 0.6
         st = Counter(h[2] for h in hits[name])
         stem = max(st.items(), key=lambda kv: (kv[1], kv[0].endswith("a"), -len(kv[0])))[0]
-        label = _cap(stem) + ("s" if is_group else "")
+        # the label is written as IAST writes the name: anusvāra before a stop → its nasal (Aṃgada → Aṅgada), so a
+        # discovered name meets the seed node of the same figure instead of minting `amgada-angada`
+        label = canonical_label(stem) + ("s" if is_group else "")
         existing = by_label.get(match_key(label)) or by_label.get(match_key(_cap(stem)))
         owners_ = alias_owner.get(match_key(label), set()) | alias_owner.get(sk(name), set())
         if not existing and owners_:
@@ -375,6 +378,10 @@ def expand_epic(epic: str) -> dict:
                 stats["attached:existing-node"] += 1
         else:
             kind, cls = _classify(name, ctx[name], 1.0 if is_group else 0.0, sk(name) in speakers)
+            decided = curated_kind(pack, label)  # a researched decision outranks the English-context guess
+            if decided:
+                kind, cls = decided
+                stats["kind:curated"] += 1
             if not kind:
                 stats["skipped:kind-unreadable"] += 1
                 samples["unreadable"].append([name, en_total[name], len(loci)])
@@ -397,9 +404,22 @@ def expand_epic(epic: str) -> dict:
                 stats[f"discovered:{kind}"] += 1
         owned_by[name] = eid
         for loc, raw, _ in hits[name]:
-            if (loc, eid) not in mentions:
-                mentions[(loc, eid)] = raw
-                method[(loc, eid)] = "name-discovery"
+            target = eid
+            fig = split_target(pack, label, loc)  # one name, several figures: decided by verse range
+            if fig:
+                target = fig["id"]
+                if target not in nodes and target not in discovered:
+                    discovered[target] = {"id": target, "kind": fig["kind"], "label": fig["label"], "basis": "text",
+                                          "sa": iast_to_dev(fig["label"]),
+                                          "props": {"layer": "structural", "discovered": "expand-itihasa:split",
+                                                    "english": name, "identity": "decided",
+                                                    "en_occurrences": en_total[name]}}
+                    if fig.get("class"):
+                        discovered[target]["class"] = fig["class"]
+                    stats["split:figures"] += 1
+            if (loc, target) not in mentions:
+                mentions[(loc, target)] = raw
+                method[(loc, target)] = "name-discovery" if target == eid else "name-discovery+split"
 
     # ---- 3. concept lexicon --------------------------------------------------------------------------
     concept_ids: dict[str, str] = {}

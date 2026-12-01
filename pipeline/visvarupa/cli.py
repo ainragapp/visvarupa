@@ -338,6 +338,37 @@ def ingest_wikisource_cmd(
     emit({g: ingest(g, not no_xcheck, vedagraph, trikakosh) for g in groups})
 
 
+@app.command()
+def conflicts(
+    write_baseline: Annotated[bool, typer.Option("--write-baseline",
+                                                 help="store the current findings as the baseline")] = False,
+    diff: Annotated[bool, typer.Option("--diff", help="fail (exit 1) on a new hard finding or any rising count")]
+    = False,
+    baseline: Annotated[Path, typer.Option(help="baseline file")] = Path("audit/conflicts-baseline.json"),
+    full: Annotated[bool, typer.Option("--full", help="print every finding, not only the summary")] = False,
+) -> None:
+    """Audit the interpretation layer (name matching, identity, kind of being, hubs, event anchors, derived
+    labels) over committed packs + bridges. Hard findings fail; soft ones are the research queue."""
+    from .conflicts import diff as diff_fn
+    from .conflicts import run_conflicts
+    from .util import read_json
+
+    res = run_conflicts()
+    path = repo_root() / baseline
+    if write_baseline:
+        path.parent.mkdir(parents=True, exist_ok=True)
+        write_json(path, res)
+    out = res if full else {"summary": res["summary"], "hard": res["hard"]}
+    if diff:
+        d = diff_fn(res, read_json(path)) if path.exists() else {"regressions": [], "improved": {},
+                                                                 "note": f"no baseline at {baseline}"}
+        out["diff"] = d
+        emit(out)
+        raise typer.Exit(1 if d["regressions"] else 0)
+    emit(out)
+    raise typer.Exit(1 if res["hard"] and not write_baseline else 0)
+
+
 @app.command("build-bridges")
 def build_bridges_cmd() -> None:
     """Hub nodes + verified cross-pack links → bridges/hubs.json, bridges/links.json."""

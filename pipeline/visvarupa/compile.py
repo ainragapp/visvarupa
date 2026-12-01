@@ -15,6 +15,7 @@ import networkx as nx
 
 from .contract import Pack
 from .ids import is_locus, parse_locus
+from .interpret import OCCURRENCE_PREDICATES, event_anchor
 from .translit import match_key, readable_fold
 from .util import dumps, gz_size, nfc, sha256_bytes, write_json
 
@@ -458,6 +459,22 @@ def compile_pack(pack: Pack, out_dir: Path | None = None, with_topology: bool = 
                         cur = first.get(end)
                         if cur is None or parse_locus(p.locus).sort_key < parse_locus(cur).sort_key:
                             first[end] = p.locus
+    # events: anchored where they happen (their own PARTICIPATES_IN / KILLS / OCCURS_AT verses), not at a curse,
+    # prophecy or summary that mentions them first (interpret.event_anchor)
+    occ: dict[str, list[str]] = defaultdict(list)
+    foretold: dict[str, set[str]] = defaultdict(set)
+    for e in all_edges:  # review edges count here: they cite where the event happens, they are not ranked
+        if e.p in OCCURRENCE_PREDICATES:
+            for end in (e.s, e.t):
+                if end in nodes and nodes[end].kind == "event":
+                    occ[end].extend(p.locus for p in e.prov if p.locus)
+        elif e.p in ("FULFILLED_IN", "PROPHECY_ABOUT") and e.t in nodes and nodes[e.t].kind == "event":
+            foretold[e.t].update(p.locus for p in e.prov if p.locus)
+    for nid, occ_loci in occ.items():
+        a = event_anchor(first.get(nid), occ_loci, foretold.get(nid, set()))
+        if a and a != first.get(nid):
+            first[nid] = a
+            res.stats.setdefault("events_reanchored", []).append(nid)  # listed for a curator's review
     entities = {
         "cols": ["id", "label", "kind", "class", "degree", "community", "first"],
         "rows": [[i, nodes[i].label, nodes[i].kind, nodes[i].cls, deg.get(i, 0), comm_of.get(i, -1), first.get(i)]
@@ -644,7 +661,9 @@ def compile_pack(pack: Pack, out_dir: Path | None = None, with_topology: bool = 
     }
     add("manifest.json", "manifest", man)
     res.stats = {"entities": len(nodes), "edges": len(edges), "ego_buckets": n_buckets,
-                 "text_shards": len(shards), "overview_nodes": len(top)}
+                 "text_shards": len(shards), "overview_nodes": len(top),
+                 **({"events_reanchored": res.stats["events_reanchored"]}
+                    if res.stats.get("events_reanchored") else {})}
 
     if out_dir is not None:
         digest = sha256_bytes(b"".join(sorted(f.name.encode() + f.data for f in res.files)))[:12]

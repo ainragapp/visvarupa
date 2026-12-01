@@ -106,6 +106,10 @@ All four kinds below are written as **claims**: `s`, `p`, `t`, `locus`, `quote`,
 6. **`why`:** one plain-English sentence (≤ 240 chars) saying what the verse states.
 7. **Report ontology misses in `proposals[]`.** Never invent a predicate.
 8. **Background knowledge may help you read the verse, but every claim must be supported by this batch's text.** If the support is elsewhere, don't claim it here; the cross-chapter stitching pass will link it.
+9. **One name is not one figure.** Before reusing a `@handle` in an episode where that figure has not appeared, check the batch for an anchor that identifies them: an epithet, a kin tie or the episode itself (Janaka *of Videha, father of Sītā* is not Janaka *Daivarāti* with Yājñavalkya). Without one, declare a `new:` entity and say in `why` which figure it might be; `visvarupa conflicts` will queue it for research.
+10. **A being is the kind the verse says.** A *kṛmi* or *kīṭa* (worm, insect), a people in the plural, a ritual object are not persons. A transformation (*kṛmibhūta*, "become a worm") or a god entering a body (*praviśya … tanum*) is a link between two entities, not one entity of two kinds; report the predicate in `proposals[]` if it is missing.
+11. **Anchor an event where it happens.** A curse, boon or prophecy that foretells an event is its own claim, linked by `FULFILLED_IN` or `PROPHECY_ABOUT`; do not file the event itself on the foretelling verse. A summary (Saṃkṣepa, Anukramaṇikā) may mention an event, never anchor it.
+12. **Word a step no more strongly than its verse.** If the text says the king of the gods *entered* an insect's body, the label says that, not "Indra, as a worm".
 
 ## Output shape (see `claims.schema.json`)
 
